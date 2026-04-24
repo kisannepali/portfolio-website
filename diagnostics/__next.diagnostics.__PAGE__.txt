@@ -1,0 +1,220 @@
+1:"$Sreact.fragment"
+2:I[59567,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/07qjeix2952h7.js"],"DiagnosticListClient"]
+8:I[97367,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+3:Tb77,
+## Clinical Background
+
+The CHA₂DS₂-VASc score is a validated clinical prediction tool used to estimate annual stroke risk in patients with **non-valvular atrial fibrillation (AF)**. It was developed to refine the earlier CHADS₂ score, particularly to identify truly low-risk patients who do not require anticoagulation.
+
+## Interpreting the Score
+
+| Score | Annual Stroke Risk | Recommendation |
+|---|---|---|
+| 0 | ~0% | No anticoagulation; no antithrombotic therapy |
+| 1 | ~1.3% | Consider anticoagulation (discuss with patient) |
+| 2 | ~2.2% | Anticoagulate |
+| 3 | ~3.2% | Anticoagulate |
+| 4 | ~4.0% | Anticoagulate |
+| ≥ 5 | > 6.7% | Anticoagulate |
+
+## Important Clinical Nuances
+
+<Callout type="warning" title="Female Sex as a Risk Modifier">
+A score of 1 attributable **solely to female sex** should NOT trigger anticoagulation. Female sex is a stroke risk modifier, not an independent risk factor. Anticoagulation is recommended for women with a score ≥ 2.
+</Callout>
+
+<Callout type="info" title="Valvular AF">
+CHA₂DS₂-VASc does **not** apply to **valvular AF** (rheumatic mitral stenosis, mechanical prosthetic heart valve). These patients require anticoagulation regardless of score — warfarin is preferred (NOACs are not approved in this setting).
+</Callout>
+
+## Anticoagulation Options
+
+For patients in whom anticoagulation is recommended:
+
+**Non-vitamin K Oral Anticoagulants (NOACs — preferred):**
+
+| Drug | Dose (standard) | Dose (reduced — criteria apply) |
+|---|---|---|
+| Apixaban | 5 mg BD | 2.5 mg BD (if ≥ 2 of: age ≥ 80, weight ≤ 60 kg, creatinine ≥ 133 µmol/L) |
+| Rivaroxaban | 20 mg OD with evening meal | 15 mg OD if eGFR 15–49 |
+| Dabigatran | 150 mg BD | 110 mg BD (age ≥ 80, high bleeding risk, or drug interactions) |
+| Edoxaban | 60 mg OD | 30 mg OD (eGFR 15–50, weight ≤ 60 kg, or verapamil/quinidine) |
+
+**Vitamin K Antagonist:**
+- Warfarin (target INR 2.0–3.0) — use if NOAC contraindicated (severe renal impairment, valvular AF, antiphospholipid syndrome)
+
+## Bleeding Risk Assessment
+
+Anticoagulation decisions must balance stroke and bleeding risk. Use **HAS-BLED score** to identify and address modifiable bleeding risk factors:
+
+- **H** — Hypertension (uncontrolled SBP > 160 mmHg)
+- **A** — Abnormal renal or liver function
+- **S** — Stroke history
+- **B** — Bleeding history or predisposition
+- **L** — Labile INR (time in therapeutic range < 60%)
+- **E** — Elderly (age > 65)
+- **D** — Drugs (antiplatelets, NSAIDs) or excess alcohol
+
+A high HAS-BLED score (≥ 3) should prompt correction of modifiable factors, **not** routine withholding of anticoagulation in patients who need it.
+
+## References
+
+1. Lip GYH et al. Refining clinical risk stratification for predicting stroke and thromboembolism in AF using a novel risk factor-based approach. *Chest.* 2010.
+2. Hindricks G et al. 2020 ESC Guidelines for AF. *Eur Heart J.* 2021.
+4:T11ed,
+## Definition
+
+Metabolic syndrome is a cluster of interrelated metabolic abnormalities that together significantly increase the risk of type 2 diabetes mellitus, cardiovascular disease, and all-cause mortality. It is not a disease in itself but a risk indicator reflecting underlying insulin resistance and visceral adiposity.
+
+## Harmonised Diagnostic Criteria (IDF/AHA/NHLBI 2009)
+
+Metabolic syndrome is present when **≥ 3 of the following 5 criteria** are met:
+
+| Criterion | Threshold |
+|---|---|
+| 1. Elevated waist circumference | ≥ 94 cm (men) / ≥ 80 cm (women) for European populations; population-specific cut-offs apply for other ethnicities |
+| 2. Elevated triglycerides | ≥ 150 mg/dL (1.7 mmol/L) — OR — on drug treatment for elevated triglycerides |
+| 3. Reduced HDL cholesterol | < 40 mg/dL (1.0 mmol/L) in men; < 50 mg/dL (1.3 mmol/L) in women — OR — on drug treatment for reduced HDL-C |
+| 4. Elevated blood pressure | Systolic ≥ 130 mmHg — OR — Diastolic ≥ 85 mmHg — OR — on antihypertensive drug treatment with a history of hypertension |
+| 5. Elevated fasting glucose | ≥ 100 mg/dL (5.6 mmol/L) — OR — on drug treatment for elevated glucose |
+
+## Waist Circumference Cut-Points by Ethnicity
+
+| Population | Men | Women |
+|---|---|---|
+| European / Caucasian | ≥ 94 cm | ≥ 80 cm |
+| South Asian, Chinese, Japanese | ≥ 90 cm | ≥ 80 cm |
+| Sub-Saharan African | ≥ 94 cm | ≥ 80 cm |
+| Ethnic South and Central American | ≥ 90 cm | ≥ 80 cm |
+
+<Callout type="info" title="Why Ethnicity Matters">
+South Asian populations develop insulin resistance and cardiovascular complications at lower BMI and waist circumference than Europeans. Using European cut-offs in South Asians significantly underestimates metabolic syndrome prevalence. This is especially relevant in Nepal and the Indian subcontinent.
+</Callout>
+
+## Pathophysiology
+
+The central defect driving metabolic syndrome is **insulin resistance**, which manifests differently in different tissues:
+
+- **Adipose tissue**: Increased lipolysis → elevated free fatty acids
+- **Liver**: Increased triglyceride synthesis, VLDL overproduction, impaired insulin-mediated glycogen synthesis → elevated fasting glucose + dyslipidaemia
+- **Skeletal muscle**: Impaired glucose uptake → compensatory hyperinsulinaemia
+- **Vasculature**: Endothelial dysfunction, pro-inflammatory state → elevated blood pressure
+
+Visceral adipose tissue is the key driver — it is metabolically active, secretes pro-inflammatory adipokines (TNF-α, IL-6, resistin) and reduces adiponectin.
+
+## Clinical Implications
+
+### Cardiovascular Risk
+- 2-fold increased risk of incident cardiovascular disease
+- 3-fold increased risk of myocardial infarction and stroke
+- Additive to traditional Framingham risk factors
+
+### Diabetes Risk
+- 5-fold increased risk of type 2 diabetes mellitus
+- Metabolic syndrome predicts diabetes onset 5–10 years in advance
+
+### Other Associations
+- Non-alcoholic fatty liver disease (NAFLD) / NASH
+- Polycystic ovary syndrome (PCOS)
+- Obstructive sleep apnoea
+- Hyperuricaemia / gout
+- Certain cancers (colorectal, breast, endometrial)
+
+## Management
+
+No pharmacological treatment is approved specifically for metabolic syndrome. Management targets each component:
+
+### Lifestyle (Primary Intervention)
+- **Physical activity**: ≥ 150 min/week moderate-intensity aerobic + resistance training
+- **Dietary modification**: Mediterranean or DASH diet; reduce refined carbohydrates, saturated fat, added sugars
+- **Weight loss**: 5–10% reduction significantly improves all components
+- **Smoking cessation**
+- **Alcohol restriction**: < 2 standard drinks/day
+
+### Pharmacological — Treat Each Component
+- Dyslipidaemia → statin (primary target: LDL-C); fibrate if severe hypertriglyceridaemia (> 500 mg/dL)
+- Hypertension → as per guideline (ACE inhibitor/ARB + CCB or thiazide)
+- Hyperglycaemia → dietary intervention; metformin in prediabetes (off-label, ADA recommended)
+
+<Callout type="tip" title="GLP-1 Receptor Agonists">
+Emerging evidence suggests GLP-1 receptor agonists (semaglutide, liraglutide) significantly improve multiple components of metabolic syndrome simultaneously — weight, blood pressure, glycaemia, and triglycerides — and may become a cornerstone therapy in high-risk patients.
+</Callout>
+
+## References
+
+1. Alberti KGMM et al. Harmonizing the Metabolic Syndrome. *Circulation.* 2009.
+2. Grundy SM et al. Metabolic Syndrome — AHA/NHLBI Statement. *Circulation.* 2005.
+3. Eckel RH et al. The Metabolic Syndrome. *Lancet.* 2005.
+5:Tbf0,
+## Background
+
+The Wells Clinical Prediction Rule for DVT (also known as the Wells Score or Wells Criteria) is the most widely validated tool for estimating pre-test probability of deep vein thrombosis. It was developed by Dr. Philip Wells and colleagues and published in 1997, with subsequent validations in large prospective cohorts.
+
+## Investigation Algorithm
+
+### Low Pre-test Probability (Score ≤ 1)
+
+1. **D-dimer (high-sensitivity)**
+   - Negative: DVT excluded — no further imaging required
+   - Positive (≥ 500 µg/L): Proceed to proximal compression ultrasound
+
+### Moderate Pre-test Probability (Score 2)
+
+1. **Proximal compression ultrasound**
+   - Positive: DVT confirmed — treat
+   - Negative: Check D-dimer
+     - D-dimer negative: DVT excluded
+     - D-dimer positive: Repeat ultrasound in 5–7 days
+
+### High Pre-test Probability (Score ≥ 3)
+
+1. **Proximal compression ultrasound**
+   - Positive: DVT confirmed — treat
+   - Negative: Serial ultrasound at 5–7 days (D-dimer less useful in this group)
+   - If clinical suspicion remains high and ultrasound negative: Consider CT venography or MR venography
+
+<Callout type="warning" title="D-Dimer Limitations">
+D-dimer has **high sensitivity but low specificity**. False positives occur in:
+- Age > 50 (age-adjusted threshold = age × 10 µg/L in patients > 50 years)
+- Pregnancy
+- Active malignancy
+- Post-surgery, trauma, infection, inflammatory states
+- Hospitalised patients
+
+In high pre-test probability patients, a positive D-dimer adds little information — proceed directly to imaging.
+</Callout>
+
+<Callout type="info" title="Age-Adjusted D-Dimer Threshold">
+For patients aged ≥ 50 years with low-moderate pre-test probability, use an age-adjusted threshold:
+**Age × 10 µg/L** (e.g., for a 70-year-old: 700 µg/L)
+
+This approach (validated in ADJUST-PE study) reduces unnecessary imaging without missing clinically significant thrombosis.
+</Callout>
+
+## Anticoagulation if DVT Confirmed
+
+### Duration
+- **Provoked DVT** (after surgery, trauma, immobilisation): 3 months
+- **Unprovoked proximal DVT**: ≥ 3 months; consider extended anticoagulation based on recurrence risk and bleeding risk
+- **Unprovoked distal DVT (calf)**: 3 months (or surveillance if low recurrence risk and mild symptoms)
+- **DVT in setting of active cancer**: Extended treatment preferred; LMWH or DOACs (rivaroxaban, apixaban)
+
+### Drug Choice
+| Agent | Route | Notes |
+|---|---|---|
+| Rivaroxaban | Oral | 15 mg BD × 21 days, then 20 mg OD |
+| Apixaban | Oral | 10 mg BD × 7 days, then 5 mg BD |
+| Dabigatran | Oral | After ≥ 5 days parenteral anticoagulation |
+| LMWH | SC | First-line in cancer, pregnancy |
+| Warfarin | Oral | With LMWH bridge; INR 2.0–3.0 |
+
+## References
+
+1. Wells PS et al. Evaluation of D-dimer in the diagnosis of suspected DVT. *NEJM.* 2003.
+2. Konstantinides SV et al. 2019 ESC Guidelines on acute pulmonary embolism. *Eur Heart J.* 2020.
+3. Righini M et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism (ADJUST-PE). *JAMA.* 2014.
+0:{"rsc":["$","$1","c",{"children":[[["$","section",null,{"className":"pt-32 pb-12 bg-navy","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","span",null,{"className":"text-xs font-bold uppercase tracking-widest text-teal mb-4 block","children":"Clinical Tools"}],["$","h1",null,{"className":"font-heading text-4xl sm:text-5xl font-bold text-white mb-4","children":"Diagnostic Criteria"}],["$","p",null,{"className":"text-white/60 text-lg max-w-xl","children":"Quick-reference diagnostic criteria, scoring systems, and clinical algorithms."}]]}]}],["$","section",null,{"className":"py-12 bg-[var(--bg)]","children":["$","div",null,{"className":"max-w-5xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","$L2",null,{"diagnostics":[{"slug":"cha2ds2-vasc-score","frontmatter":{"title":"CHA₂DS₂-VASc Score","category":"Cardiology","type":"scoring-system","description":"Stroke risk stratification in non-valvular atrial fibrillation to guide anticoagulation decisions","interactive":true,"criteria":[{"label":"Congestive Heart Failure (or LVEF < 40%)","points":1},{"label":"Hypertension","points":1},{"label":"Age ≥ 75 years","points":2},{"label":"Diabetes Mellitus","points":1},{"label":"Stroke / TIA / Thromboembolism (prior history)","points":2},{"label":"Vascular Disease (prior MI, peripheral artery disease, or aortic plaque)","points":1},{"label":"Age 65–74 years","points":1},{"label":"Sex Category (Female)","points":1}],"interpretations":[{"range":[0,0],"risk":"Low","color":"green","recommendation":"Anticoagulation not recommended. No antithrombotic therapy preferred."},{"range":[1,1],"risk":"Low-Moderate","color":"yellow","recommendation":"Anticoagulation should be considered (shared decision-making). Females with score of 1 attributable solely to sex — do not anticoagulate."},{"range":[2,9],"risk":"Moderate-High","color":"red","recommendation":"Oral anticoagulation recommended. Prefer NOAC over VKA if eligible."}]},"content":"$3","readTime":3},{"slug":"metabolic-syndrome-criteria","frontmatter":{"title":"Metabolic Syndrome — Diagnostic Criteria","category":"Endocrinology","type":"classification-criteria","description":"Harmonised IDF/AHA/NHLBI criteria for diagnosing metabolic syndrome","interactive":false},"content":"$4","readTime":4},{"slug":"wells-score-dvt","frontmatter":{"title":"Wells Score for DVT","category":"Vascular Medicine","type":"scoring-system","description":"Pre-test probability assessment for deep vein thrombosis to guide investigation strategy","interactive":true,"criteria":[{"label":"Active cancer (treatment ongoing, within 6 months, or palliative)","points":1},{"label":"Paralysis, paresis, or recent plaster immobilisation of lower extremities","points":1},{"label":"Recently bedridden ≥ 3 days or major surgery within 12 weeks requiring general or regional anaesthesia","points":1},{"label":"Localised tenderness along the distribution of the deep venous system","points":1},{"label":"Entire leg swollen","points":1},{"label":"Calf swelling ≥ 3 cm larger than asymptomatic side (measured 10 cm below tibial tuberosity)","points":1},{"label":"Pitting oedema confined to the symptomatic leg","points":1},{"label":"Collateral superficial veins (non-varicose)","points":1},{"label":"Previously documented DVT","points":1},{"label":"Alternative diagnosis at least as likely as DVT","points":-2}],"interpretations":[{"range":[-2,1],"risk":"Low Probability","color":"green","recommendation":"D-dimer first. If negative, DVT excluded. If positive, proceed to ultrasound."},{"range":[2,2],"risk":"Moderate Probability","color":"yellow","recommendation":"Proximal leg ultrasound. If negative, D-dimer; if D-dimer negative, DVT excluded. If D-dimer positive, repeat ultrasound in 1 week."},{"range":[3,11],"risk":"High Probability","color":"red","recommendation":"Proximal leg ultrasound. If negative, consider serial ultrasound or venography. D-dimer alone insufficient to exclude DVT."}]},"content":"$5","readTime":3}],"categories":["Cardiology","Endocrinology","Vascular Medicine"]}]}]}]],["$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JlTDIiB8W9on2cmZQ1ITs"}
+6:["$","script","script-0",{"src":"/_next/static/chunks/07qjeix2952h7.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

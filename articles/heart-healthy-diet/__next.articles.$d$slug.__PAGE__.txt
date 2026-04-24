@@ -1,0 +1,130 @@
+1:"$Sreact.fragment"
+2:I[11176,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"ReadingProgress"]
+3:I[58541,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"default"]
+4:I[93127,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"TableOfContents"]
+21:I[97367,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js"],"OutletBoundary"]
+22:"$Sreact.suspense"
+24:I[87661,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"ShareButtons"]
+25:I[27993,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"DoctorPhoto"]
+5:T155b,
+## Sorting Evidence from Marketing
+
+Nutrition science is one of the most confusing areas of medicine, partly because of inherent methodological challenges — we cannot easily run long-term randomised controlled trials on diets — and partly because the food industry has considerable influence on public messaging. This article summarises the current state of evidence from the highest-quality studies available.
+
+## What We Know with Confidence
+
+### The Mediterranean Diet Has the Strongest Evidence
+
+The **PREDIMED trial** (Prevención con Dieta Mediterránea) — a landmark Spanish RCT of over 7,400 participants — demonstrated that a Mediterranean diet supplemented with extra-virgin olive oil or mixed nuts reduced major cardiovascular events by approximately 30% compared to a low-fat control diet over nearly five years.
+
+**Core components:**
+
+- **Abundant**: vegetables, fruits, legumes, whole grains, nuts, seeds, olive oil
+- **Moderate**: fish and seafood (≥ 2 servings/week), poultry, dairy, eggs
+- **Limited**: red meat, processed meat, sweets, sugar-sweetened beverages
+- **Optional**: moderate red wine with meals
+
+### Trans Fats Must Be Eliminated
+
+Industrial trans fatty acids (partially hydrogenated vegetable oils) are strongly linked to cardiovascular disease through multiple mechanisms: they raise LDL cholesterol, lower HDL cholesterol, promote inflammation, and impair endothelial function. Most countries have now mandated elimination or severe restriction of trans fats from the food supply.
+
+<Callout type="warning" title="Reading Food Labels">
+Despite regulatory progress, trans fats may still lurk in some packaged foods, particularly imported products. Foods labelled "0g trans fat" can legally contain up to 0.5g per serving. Check ingredient lists for "partially hydrogenated oil."
+</Callout>
+
+### Saturated Fat: A More Nuanced Picture
+
+For decades, saturated fat was cast as the primary dietary villain. The picture has since become more nuanced:
+
+- Replacing saturated fat with **refined carbohydrates** provides no cardiovascular benefit
+- Replacing saturated fat with **polyunsaturated fats** (linoleic acid from vegetable oils) reduces cardiovascular events
+- **Food sources matter** — saturated fat from dairy is not equivalent to saturated fat from processed meat
+
+The current consensus supports limiting saturated fat to < 7–10% of total caloric intake, while being mindful of what replaces it.
+
+### Omega-3 Fatty Acids
+
+**Marine omega-3s (EPA and DHA)** from fatty fish have demonstrated:
+- Reduced triglycerides (significant effect)
+- Anti-inflammatory and antithrombotic properties
+- Reduced cardiovascular mortality at higher doses (REDUCE-IT trial with icosapent ethyl at 4g/day)
+
+**Recommendation**: 2+ servings of fatty fish per week (salmon, mackerel, sardines, herring). Supplementation may be considered in high-risk patients with elevated triglycerides.
+
+## Specific Foods: Evidence Summary
+
+| Food/Pattern | Evidence | Direction |
+|---|---|---|
+| Vegetables & fruits | Strong | Protective |
+| Whole grains | Moderate-Strong | Protective |
+| Nuts (especially walnuts) | Strong | Protective |
+| Olive oil (extra-virgin) | Strong | Protective |
+| Fatty fish | Moderate-Strong | Protective |
+| Legumes | Moderate | Protective |
+| Red/processed meat | Moderate | Harmful |
+| Sugar-sweetened beverages | Strong | Harmful |
+| Ultra-processed foods | Growing evidence | Harmful |
+| Alcohol (> moderate) | Strong | Harmful |
+
+## Ultra-Processed Foods: The New Frontier
+
+The NOVA classification system categorises foods by degree of industrial processing. Growing observational evidence links high ultra-processed food intake (Group 4 — industrially formulated with additives, minimal whole food content) to increased cardiovascular mortality, independent of nutrient content.
+
+This suggests that the **matrix of food** — how it is processed and what it is made with — matters beyond simple nutrient analysis.
+
+<Callout type="tip" title="Practical Principle">
+Rather than obsessing over individual nutrients, focus on **food quality and patterns**: an abundance of minimally processed plant foods, regular fish consumption, olive oil as the primary fat, limited processed and ultra-processed foods. This approach captures the complexity of food synergy.
+</Callout>
+
+## Sodium and Blood Pressure
+
+Excess dietary sodium raises blood pressure, a major cardiovascular risk factor. The DASH-Sodium trial demonstrated meaningful blood pressure reductions with sodium restriction to 1,500–2,300 mg/day, particularly in those with existing hypertension.
+
+**Practical reduction strategies:**
+1. Cook with minimal added salt; use herbs, spices, citrus instead
+2. Choose low-sodium versions of canned goods
+3. Limit processed meats, pickled foods, and fast food
+4. Be mindful of restaurant meals (often very high in sodium)
+
+## Putting It Together: Practical Guidance
+
+You do not need to achieve dietary perfection. Sustainable improvements over time have cumulative benefit. Starting points:
+
+1. **Replace** refined grains with whole grains in at least half of grain servings
+2. **Add** one additional serving of vegetables per day
+3. **Swap** red meat for fish or legumes twice a week
+4. **Switch** from butter to extra-virgin olive oil for cooking
+5. **Eliminate** sugar-sweetened beverages
+
+These modest changes, maintained long-term, translate to meaningful cardiovascular risk reduction.
+
+<MedicalDisclaimer />
+0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","section",null,{"className":"pt-32 pb-12 bg-navy","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","div",null,{"className":"mb-4","children":["$","span",null,{"className":"inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal/10 text-teal","children":"Nutrition"}]}],["$","h1",null,{"className":"font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6","children":"The Heart-Healthy Diet: What the Evidence Actually Says"}],["$","p",null,{"className":"text-white/60 text-lg mb-8","children":"With conflicting nutrition advice everywhere, it's hard to know what truly protects your heart. This article cuts through the noise with evidence-based dietary guidance for cardiovascular health."}],["$","div",null,{"className":"flex flex-wrap items-center gap-5 text-sm text-white/50","children":[["$","span",null,{"className":"flex items-center gap-2","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2","key":"975kel"}],["circle",{"cx":"12","cy":"7","r":"4","key":"17ys0d"}]],"className":"lucide-user w-4 h-4","aria-hidden":true}],"Dr. Kisan Nepali"]}],["$","span",null,{"className":"flex items-center gap-2","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M8 2v4","key":"1cmpym"}],["path",{"d":"M16 2v4","key":"4m81vk"}],["rect",{"width":"18","height":"18","x":"3","y":"4","rx":"2","key":"1hopcy"}],["path",{"d":"M3 10h18","key":"8toen8"}]],"className":"lucide-calendar w-4 h-4","aria-hidden":true}],"February 15, 2026"]}],["$","span",null,{"className":"flex items-center gap-2","children":[["$","$L3",null,{"iconNode":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 6v6l4 2","key":"mmk7yg"}]],"className":"lucide-clock w-4 h-4","aria-hidden":true}],4," min read"]}]]}]]}]}],["$","section",null,{"className":"py-12 bg-[var(--bg)]","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","div",null,{"className":"flex gap-10 xl:gap-16","children":[["$","$L4",null,{"content":"$5"}],"$L6"]}]}]}],false],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JlTDIiB8W9on2cmZQ1ITs"}
+6:["$","article",null,{"className":"flex-1 min-w-0","children":["",["$","div",null,{"className":"prose prose-lg max-w-none","children":[["$","h2",null,{"children":"Sorting Evidence from Marketing"}],"\n",["$","p",null,{"children":"Nutrition science is one of the most confusing areas of medicine, partly because of inherent methodological challenges — we cannot easily run long-term randomised controlled trials on diets — and partly because the food industry has considerable influence on public messaging. This article summarises the current state of evidence from the highest-quality studies available."}],"\n",["$","h2",null,{"children":"What We Know with Confidence"}],"\n",["$","h3",null,{"children":"The Mediterranean Diet Has the Strongest Evidence"}],"\n",["$","p",null,{"children":["The ",["$","strong",null,{"children":"PREDIMED trial"}]," (Prevención con Dieta Mediterránea) — a landmark Spanish RCT of over 7,400 participants — demonstrated that a Mediterranean diet supplemented with extra-virgin olive oil or mixed nuts reduced major cardiovascular events by approximately 30% compared to a low-fat control diet over nearly five years."]}],"\n",["$","p",null,{"children":["$","strong",null,{"children":"Core components:"}]}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Abundant"}],": vegetables, fruits, legumes, whole grains, nuts, seeds, olive oil"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Moderate"}],": fish and seafood (≥ 2 servings/week), poultry, dairy, eggs"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Limited"}],": red meat, processed meat, sweets, sugar-sweetened beverages"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Optional"}],": moderate red wine with meals"]}],"\n"]}],"\n",["$","h3",null,{"children":"Trans Fats Must Be Eliminated"}],"\n",["$","p",null,{"children":"Industrial trans fatty acids (partially hydrogenated vegetable oils) are strongly linked to cardiovascular disease through multiple mechanisms: they raise LDL cholesterol, lower HDL cholesterol, promote inflammation, and impair endothelial function. Most countries have now mandated elimination or severe restriction of trans fats from the food supply."}],"\n",["$","div",null,{"className":"my-6 rounded-xl border-l-4 p-4 border-amber-500 bg-amber-50 dark:bg-amber-900/20","role":"alert","children":[["$","div",null,{"className":"flex items-center gap-2 font-semibold text-sm mb-2 text-amber-700 dark:text-amber-400","children":[["$","$L3",null,{"iconNode":[["path",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3","key":"wmoenq"}],["path",{"d":"M12 9v4","key":"juzpu7"}],["path",{"d":"M12 17h.01","key":"p32p05"}]],"className":"lucide-triangle-alert w-5 h-5"}],"Reading Food Labels"]}],["$","div",null,{"className":"text-sm leading-relaxed text-amber-800 dark:text-amber-300","children":["$","p",null,{"children":"Despite regulatory progress, trans fats may still lurk in some packaged foods, particularly imported products. Foods labelled \"0g trans fat\" can legally contain up to 0.5g per serving. Check ingredient lists for \"partially hydrogenated oil.\""}]}]]}],"\n",["$","h3",null,{"children":"Saturated Fat: A More Nuanced Picture"}],"\n",["$","p",null,{"children":"For decades, saturated fat was cast as the primary dietary villain. The picture has since become more nuanced:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":["Replacing saturated fat with ",["$","strong",null,{"children":"refined carbohydrates"}]," provides no cardiovascular benefit"]}],"\n",["$","li",null,{"children":["Replacing saturated fat with ",["$","strong",null,{"children":"polyunsaturated fats"}]," (linoleic acid from vegetable oils) reduces cardiovascular events"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Food sources matter"}]," — saturated fat from dairy is not equivalent to saturated fat from processed meat"]}],"\n"]}],"\n","$L9","\n","$La","\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c"]}],"$L1d","$L1e","$L1f","$L20"]}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/16eulqzbvqkx7.js","async":true}]
+8:["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+9:["$","p",null,{"children":"The current consensus supports limiting saturated fat to < 7–10% of total caloric intake, while being mindful of what replaces it."}]
+a:["$","h3",null,{"children":"Omega-3 Fatty Acids"}]
+b:["$","p",null,{"children":[["$","strong",null,{"children":"Marine omega-3s (EPA and DHA)"}]," from fatty fish have demonstrated:"]}]
+c:["$","ul",null,{"children":["\n",["$","li",null,{"children":"Reduced triglycerides (significant effect)"}],"\n",["$","li",null,{"children":"Anti-inflammatory and antithrombotic properties"}],"\n",["$","li",null,{"children":"Reduced cardiovascular mortality at higher doses (REDUCE-IT trial with icosapent ethyl at 4g/day)"}],"\n"]}]
+d:["$","p",null,{"children":[["$","strong",null,{"children":"Recommendation"}],": 2+ servings of fatty fish per week (salmon, mackerel, sardines, herring). Supplementation may be considered in high-risk patients with elevated triglycerides."]}]
+e:["$","h2",null,{"children":"Specific Foods: Evidence Summary"}]
+f:["$","p",null,{"children":"| Food/Pattern | Evidence | Direction |\n|---|---|---|\n| Vegetables & fruits | Strong | Protective |\n| Whole grains | Moderate-Strong | Protective |\n| Nuts (especially walnuts) | Strong | Protective |\n| Olive oil (extra-virgin) | Strong | Protective |\n| Fatty fish | Moderate-Strong | Protective |\n| Legumes | Moderate | Protective |\n| Red/processed meat | Moderate | Harmful |\n| Sugar-sweetened beverages | Strong | Harmful |\n| Ultra-processed foods | Growing evidence | Harmful |\n| Alcohol (> moderate) | Strong | Harmful |"}]
+10:["$","h2",null,{"children":"Ultra-Processed Foods: The New Frontier"}]
+11:["$","p",null,{"children":"The NOVA classification system categorises foods by degree of industrial processing. Growing observational evidence links high ultra-processed food intake (Group 4 — industrially formulated with additives, minimal whole food content) to increased cardiovascular mortality, independent of nutrient content."}]
+12:["$","p",null,{"children":["This suggests that the ",["$","strong",null,{"children":"matrix of food"}]," — how it is processed and what it is made with — matters beyond simple nutrient analysis."]}]
+13:["$","div",null,{"className":"my-6 rounded-xl border-l-4 p-4 border-teal bg-teal/5","role":"note","children":[["$","div",null,{"className":"flex items-center gap-2 font-semibold text-sm mb-2 text-teal","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5","key":"1gvzjb"}],["path",{"d":"M9 18h6","key":"x1upvd"}],["path",{"d":"M10 22h4","key":"ceow96"}]],"className":"lucide-lightbulb w-5 h-5"}],"Practical Principle"]}],["$","div",null,{"className":"text-sm leading-relaxed text-teal-dark dark:text-teal-light","children":["$","p",null,{"children":["Rather than obsessing over individual nutrients, focus on ",["$","strong",null,{"children":"food quality and patterns"}],": an abundance of minimally processed plant foods, regular fish consumption, olive oil as the primary fat, limited processed and ultra-processed foods. This approach captures the complexity of food synergy."]}]}]]}]
+14:["$","h2",null,{"children":"Sodium and Blood Pressure"}]
+15:["$","p",null,{"children":"Excess dietary sodium raises blood pressure, a major cardiovascular risk factor. The DASH-Sodium trial demonstrated meaningful blood pressure reductions with sodium restriction to 1,500–2,300 mg/day, particularly in those with existing hypertension."}]
+16:["$","p",null,{"children":["$","strong",null,{"children":"Practical reduction strategies:"}]}]
+17:["$","ol",null,{"children":["\n",["$","li",null,{"children":"Cook with minimal added salt; use herbs, spices, citrus instead"}],"\n",["$","li",null,{"children":"Choose low-sodium versions of canned goods"}],"\n",["$","li",null,{"children":"Limit processed meats, pickled foods, and fast food"}],"\n",["$","li",null,{"children":"Be mindful of restaurant meals (often very high in sodium)"}],"\n"]}]
+18:["$","h2",null,{"children":"Putting It Together: Practical Guidance"}]
+19:["$","p",null,{"children":"You do not need to achieve dietary perfection. Sustainable improvements over time have cumulative benefit. Starting points:"}]
+1a:["$","ol",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Replace"}]," refined grains with whole grains in at least half of grain servings"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Add"}]," one additional serving of vegetables per day"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Swap"}]," red meat for fish or legumes twice a week"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Switch"}]," from butter to extra-virgin olive oil for cooking"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Eliminate"}]," sugar-sweetened beverages"]}],"\n"]}]
+1b:["$","p",null,{"children":"These modest changes, maintained long-term, translate to meaningful cardiovascular risk reduction."}]
+1c:["$","aside",null,{"className":"mt-10 flex gap-3 rounded-xl border border-amber-200 bg-amber-50 dark:border-amber-900/40 dark:bg-amber-900/10 p-4","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z","key":"oel41y"}],["path",{"d":"M12 8v4","key":"1got3b"}],["path",{"d":"M12 16h.01","key":"1drbdi"}]],"className":"lucide-shield-alert w-5 h-5 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400","aria-hidden":true}],["$","p",null,{"className":"text-sm text-amber-800 dark:text-amber-300 leading-relaxed","children":[["$","strong",null,{"className":"font-semibold","children":"Disclaimer:"}]," ","This content is for informational and educational purposes only. It does not constitute medical advice and should not replace consultation with a qualified healthcare professional."]}]]}]
+1d:["$","div",null,{"className":"mt-10 flex flex-wrap gap-2","children":[["$","span","diet",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","diet"]}],["$","span","nutrition",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","nutrition"]}],["$","span","heart health",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","heart health"]}],["$","span","cardiovascular",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","cardiovascular"]}],["$","span","prevention",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","prevention"]}]]}]
+1e:["$","div",null,{"className":"mt-10 pt-8 border-t border-[var(--card-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4","children":["$","$L24",null,{"title":"The Heart-Healthy Diet: What the Evidence Actually Says","url":"https://www.drkisannepali.gov.np/articles/heart-healthy-diet"}]}]
+1f:["$","div",null,{"className":"mt-10 rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] p-6 flex gap-5 items-center","children":[["$","div",null,{"className":"w-16 h-16 rounded-full overflow-hidden border-2 border-teal/30 shrink-0","children":["$","$L25",null,{"src":"/images/doctor.svg","alt":"Dr. Kisan Nepali","rounded":"full","className":"w-16 h-16"}]}],["$","div",null,{"children":[["$","div",null,{"className":"font-heading font-bold text-[var(--fg)]","children":"Dr. Kisan Nepali"}],["$","div",null,{"className":"text-sm text-teal mb-1","children":"MD, MS (Orthopaedics), FIOS"}],["$","p",null,{"className":"text-xs text-[var(--muted-fg)] leading-relaxed","children":["Orthopaedic Surgery"," — ","Dedicated to Evidence-Based Patient Care"]}]]}]]}]
+20:["$","aside",null,{"className":"mt-10 flex gap-3 rounded-xl border border-amber-200 bg-amber-50 dark:border-amber-900/40 dark:bg-amber-900/10 p-4","children":[["$","$L3",null,{"iconNode":"$1c:props:children:0:props:iconNode","className":"lucide-shield-alert w-5 h-5 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400","aria-hidden":true}],["$","p",null,{"className":"text-sm text-amber-800 dark:text-amber-300 leading-relaxed","children":[["$","strong",null,{"className":"font-semibold","children":"Disclaimer:"}]," ","This content is for informational and educational purposes only. It does not constitute medical advice and should not replace consultation with a qualified healthcare professional."]}]]}]
+23:null

@@ -1,0 +1,300 @@
+1:"$Sreact.fragment"
+2:I[50858,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/0~fvhj.ir0yth.js"],"ArticleListClient"]
+8:I[97367,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+3:T138f,
+## What Is Hypertension?
+
+Hypertension — commonly known as high blood pressure — is a condition in which the force of blood against your artery walls is consistently too high. Blood pressure is measured in millimetres of mercury (mmHg) and recorded as two numbers:
+
+- **Systolic pressure** (top number): pressure when your heart beats
+- **Diastolic pressure** (bottom number): pressure when your heart rests between beats
+
+Normal blood pressure is considered **less than 120/80 mmHg**.
+
+<Callout type="info" title="Blood Pressure Classification (ACC/AHA 2017)">
+- **Normal**: < 120/80 mmHg
+- **Elevated**: 120–129 / < 80 mmHg
+- **Stage 1 Hypertension**: 130–139 / 80–89 mmHg
+- **Stage 2 Hypertension**: ≥ 140 / ≥ 90 mmHg
+- **Hypertensive Crisis**: > 180 / > 120 mmHg — seek emergency care immediately
+</Callout>
+
+## Why Is Hypertension Dangerous?
+
+Hypertension is called the "silent killer" because most people experience no symptoms until serious damage has occurred. Chronically elevated blood pressure:
+
+1. **Damages artery walls** — creating sites for plaque buildup (atherosclerosis)
+2. **Overloads the heart** — leading to left ventricular hypertrophy and eventual heart failure
+3. **Strains the kidneys** — leading to chronic kidney disease
+4. **Threatens the brain** — increasing risk of stroke and vascular dementia
+5. **Damages blood vessels in the eyes** — potentially causing vision loss
+
+## Causes and Risk Factors
+
+### Primary (Essential) Hypertension
+Over 90% of hypertension cases have no single identifiable cause. Risk factors include:
+
+- Family history of hypertension
+- Age (risk increases with age)
+- Excess body weight or obesity
+- Sedentary lifestyle
+- High-sodium diet
+- Tobacco use
+- Excessive alcohol consumption
+- Chronic stress
+
+### Secondary Hypertension
+About 5–10% of cases are caused by an underlying condition:
+
+- Chronic kidney disease
+- Primary aldosteronism (adrenal gland disorder)
+- Obstructive sleep apnoea
+- Thyroid or parathyroid disease
+- Certain medications (NSAIDs, oral contraceptives, decongestants)
+
+<Callout type="warning" title="When to Seek Immediate Care">
+If your blood pressure exceeds 180/120 mmHg AND you experience chest pain, shortness of breath, severe headache, visual changes, or neurological symptoms, seek emergency care immediately. This constitutes a hypertensive emergency.
+</Callout>
+
+## Diagnosis
+
+A single elevated reading does not diagnose hypertension. Your doctor will:
+
+1. Take multiple readings on separate occasions
+2. Have you measure blood pressure at home (home blood pressure monitoring)
+3. May perform 24-hour ambulatory blood pressure monitoring (ABPM)
+4. Investigate for secondary causes if clinically indicated
+
+## Treatment Approaches
+
+### Lifestyle Modifications (First-Line for All Patients)
+
+| Intervention | Expected Reduction |
+|---|---|
+| DASH diet | 8–14 mmHg |
+| Sodium restriction (< 2.3 g/day) | 2–8 mmHg |
+| Regular aerobic exercise | 4–9 mmHg |
+| Weight loss (per 10 kg lost) | 5–20 mmHg |
+| Alcohol reduction | 2–4 mmHg |
+| Smoking cessation | Variable but essential |
+
+### Pharmacological Treatment
+
+For Stage 2 hypertension or high cardiovascular risk, medication is added alongside lifestyle changes. Common first-line agents include:
+
+- **ACE inhibitors or ARBs** (e.g., ramipril, losartan) — particularly beneficial in diabetic patients
+- **Calcium channel blockers** (e.g., amlodipine) — effective across all groups
+- **Thiazide diuretics** (e.g., indapamide, chlorthalidone) — particularly effective in elderly patients
+
+Most patients require 2 or more medications to achieve adequate control.
+
+<Callout type="tip" title="The HEARTS Bundle">
+The WHO HEARTS Technical Package provides a proven pathway to improved hypertension control:
+**H**ealthy lifestyle counselling • **E**vidence-based treatment protocols • **A**ccess to essential medicines • **R**isk-based cardiovascular management • **T**eam-based care • **S**ystems for monitoring
+</Callout>
+
+## Living With Hypertension
+
+Hypertension is a lifelong condition requiring continuous management. Keys to success:
+
+- **Adhere to medications** — do not stop without consulting your doctor, even if you feel well
+- **Monitor at home** — keep a blood pressure diary to share with your healthcare team
+- **Attend regular follow-up** — blood pressure targets and treatment may need adjustment over time
+- **Manage other risk factors** — diabetes, high cholesterol, and smoking multiply cardiovascular risk
+
+## Conclusion
+
+Hypertension is highly prevalent, often asymptomatic, and — critically — highly treatable. With appropriate lifestyle changes and, when necessary, evidence-based medications, blood pressure can be controlled in the vast majority of patients, dramatically reducing the risk of heart attack, stroke, and premature death.
+
+If you have concerns about your blood pressure, do not hesitate to schedule an appointment for a comprehensive assessment.
+
+<MedicalDisclaimer />
+4:T11bd,
+## The Diabetes Prevention Opportunity
+
+Type 2 diabetes mellitus (T2DM) is one of the most prevalent chronic diseases globally, affecting over 537 million adults worldwide — a number projected to reach 783 million by 2045. The paradox is that T2DM is largely a preventable disease, with robust evidence demonstrating that structured lifestyle interventions can prevent or significantly delay its onset in high-risk individuals.
+
+## Who Is at Risk?
+
+Before discussing prevention, it is important to identify those at elevated risk:
+
+- Prediabetes (impaired fasting glucose or impaired glucose tolerance)
+- Overweight or obesity (BMI ≥ 25 kg/m²)
+- Family history of T2DM (first-degree relative)
+- History of gestational diabetes mellitus (GDM)
+- Physical inactivity
+- Age ≥ 45 years
+- Certain ethnicities (South Asian, East Asian, Black African descent carry higher risk at lower BMI)
+- Polycystic ovary syndrome (PCOS)
+- History of cardiovascular disease
+
+<Callout type="info" title="The Prediabetes Stage">
+Prediabetes — defined as fasting glucose 100–125 mg/dL or HbA1c 5.7–6.4% — is the critical intervention window. The Diabetes Prevention Program demonstrated that 58% of prediabetic individuals who adopted intensive lifestyle changes did not progress to diabetes over three years.
+</Callout>
+
+## Lifestyle Interventions with the Strongest Evidence
+
+### 1. Structured Physical Activity
+
+The landmark Diabetes Prevention Program (DPP) and Finnish Diabetes Prevention Study both demonstrated that **150 minutes per week of moderate-intensity aerobic exercise** — equivalent to brisk walking — is a cornerstone of diabetes prevention.
+
+**Mechanisms of benefit:**
+- Improved insulin sensitivity in skeletal muscle
+- Increased GLUT-4 transporter expression
+- Reduced hepatic glucose production
+- Weight loss and reduction of visceral adiposity
+
+**Recommendation:** Combine aerobic exercise (≥ 150 min/week) with resistance training (2–3 sessions/week).
+
+### 2. Dietary Modification
+
+No single "diabetes prevention diet" has been universally adopted, but consistent principles emerge:
+
+| Dietary Pattern | Evidence Level | Key Features |
+|---|---|---|
+| Mediterranean diet | High (RCTs) | Olive oil, vegetables, legumes, fish, moderate red wine |
+| Low glycaemic index | Moderate | Whole grains, legumes over refined carbohydrates |
+| DASH diet | Moderate | High fruit/vegetable, low sodium, dairy |
+| Very low calorie | High (for weight loss) | Total caloric restriction, often 800–1200 kcal/day |
+
+Key principles applicable across patterns:
+- Prioritise whole, minimally processed foods
+- Replace saturated fats with unsaturated fats
+- Limit added sugars and sugar-sweetened beverages
+- Increase dietary fibre (target: ≥ 30 g/day)
+
+### 3. Weight Management
+
+The DPP demonstrated that losing **5–7% of body weight** reduced diabetes incidence by 58%. The mechanism is primarily reduction of visceral adiposity, which drives insulin resistance.
+
+<Callout type="tip" title="Clinical Insight">
+Even modest weight loss (5–7% of body weight) produces clinically significant improvements in insulin sensitivity, often normalising glucose in those with mild prediabetes. Perfection is not the goal — progress is.
+</Callout>
+
+## Pharmacological Prevention
+
+For high-risk individuals who cannot achieve adequate lifestyle modification:
+
+- **Metformin** — FDA-approved for diabetes prevention; particularly effective in younger patients, those with BMI > 35, and women with prior GDM. Reduces risk by ~31% in the DPP.
+- **GLP-1 receptor agonists** — emerging evidence for risk reduction; approved for weight management in obesity.
+- **Acarbose** — modest evidence; used in some Asian populations.
+
+## Monitoring and Follow-Up
+
+High-risk individuals should have annual screening:
+1. Fasting plasma glucose
+2. HbA1c
+3. 2-hour plasma glucose after 75g oral glucose tolerance test (if other tests inconclusive)
+
+Early detection enables earlier intervention, when the disease is most modifiable.
+
+## A Note on Behavioural Change
+
+Knowledge alone is insufficient. Successful prevention programmes integrate:
+
+- **Goal-setting and self-monitoring** (e.g., step counters, food diaries)
+- **Problem-solving skills** for common barriers
+- **Social support** — family, peer groups, or structured programmes
+- **Regular contact** with a healthcare team
+
+Structured programmes modelled on the DPP curriculum are now available in many countries and are highly recommended for those with prediabetes.
+
+<MedicalDisclaimer />
+5:T155b,
+## Sorting Evidence from Marketing
+
+Nutrition science is one of the most confusing areas of medicine, partly because of inherent methodological challenges — we cannot easily run long-term randomised controlled trials on diets — and partly because the food industry has considerable influence on public messaging. This article summarises the current state of evidence from the highest-quality studies available.
+
+## What We Know with Confidence
+
+### The Mediterranean Diet Has the Strongest Evidence
+
+The **PREDIMED trial** (Prevención con Dieta Mediterránea) — a landmark Spanish RCT of over 7,400 participants — demonstrated that a Mediterranean diet supplemented with extra-virgin olive oil or mixed nuts reduced major cardiovascular events by approximately 30% compared to a low-fat control diet over nearly five years.
+
+**Core components:**
+
+- **Abundant**: vegetables, fruits, legumes, whole grains, nuts, seeds, olive oil
+- **Moderate**: fish and seafood (≥ 2 servings/week), poultry, dairy, eggs
+- **Limited**: red meat, processed meat, sweets, sugar-sweetened beverages
+- **Optional**: moderate red wine with meals
+
+### Trans Fats Must Be Eliminated
+
+Industrial trans fatty acids (partially hydrogenated vegetable oils) are strongly linked to cardiovascular disease through multiple mechanisms: they raise LDL cholesterol, lower HDL cholesterol, promote inflammation, and impair endothelial function. Most countries have now mandated elimination or severe restriction of trans fats from the food supply.
+
+<Callout type="warning" title="Reading Food Labels">
+Despite regulatory progress, trans fats may still lurk in some packaged foods, particularly imported products. Foods labelled "0g trans fat" can legally contain up to 0.5g per serving. Check ingredient lists for "partially hydrogenated oil."
+</Callout>
+
+### Saturated Fat: A More Nuanced Picture
+
+For decades, saturated fat was cast as the primary dietary villain. The picture has since become more nuanced:
+
+- Replacing saturated fat with **refined carbohydrates** provides no cardiovascular benefit
+- Replacing saturated fat with **polyunsaturated fats** (linoleic acid from vegetable oils) reduces cardiovascular events
+- **Food sources matter** — saturated fat from dairy is not equivalent to saturated fat from processed meat
+
+The current consensus supports limiting saturated fat to < 7–10% of total caloric intake, while being mindful of what replaces it.
+
+### Omega-3 Fatty Acids
+
+**Marine omega-3s (EPA and DHA)** from fatty fish have demonstrated:
+- Reduced triglycerides (significant effect)
+- Anti-inflammatory and antithrombotic properties
+- Reduced cardiovascular mortality at higher doses (REDUCE-IT trial with icosapent ethyl at 4g/day)
+
+**Recommendation**: 2+ servings of fatty fish per week (salmon, mackerel, sardines, herring). Supplementation may be considered in high-risk patients with elevated triglycerides.
+
+## Specific Foods: Evidence Summary
+
+| Food/Pattern | Evidence | Direction |
+|---|---|---|
+| Vegetables & fruits | Strong | Protective |
+| Whole grains | Moderate-Strong | Protective |
+| Nuts (especially walnuts) | Strong | Protective |
+| Olive oil (extra-virgin) | Strong | Protective |
+| Fatty fish | Moderate-Strong | Protective |
+| Legumes | Moderate | Protective |
+| Red/processed meat | Moderate | Harmful |
+| Sugar-sweetened beverages | Strong | Harmful |
+| Ultra-processed foods | Growing evidence | Harmful |
+| Alcohol (> moderate) | Strong | Harmful |
+
+## Ultra-Processed Foods: The New Frontier
+
+The NOVA classification system categorises foods by degree of industrial processing. Growing observational evidence links high ultra-processed food intake (Group 4 — industrially formulated with additives, minimal whole food content) to increased cardiovascular mortality, independent of nutrient content.
+
+This suggests that the **matrix of food** — how it is processed and what it is made with — matters beyond simple nutrient analysis.
+
+<Callout type="tip" title="Practical Principle">
+Rather than obsessing over individual nutrients, focus on **food quality and patterns**: an abundance of minimally processed plant foods, regular fish consumption, olive oil as the primary fat, limited processed and ultra-processed foods. This approach captures the complexity of food synergy.
+</Callout>
+
+## Sodium and Blood Pressure
+
+Excess dietary sodium raises blood pressure, a major cardiovascular risk factor. The DASH-Sodium trial demonstrated meaningful blood pressure reductions with sodium restriction to 1,500–2,300 mg/day, particularly in those with existing hypertension.
+
+**Practical reduction strategies:**
+1. Cook with minimal added salt; use herbs, spices, citrus instead
+2. Choose low-sodium versions of canned goods
+3. Limit processed meats, pickled foods, and fast food
+4. Be mindful of restaurant meals (often very high in sodium)
+
+## Putting It Together: Practical Guidance
+
+You do not need to achieve dietary perfection. Sustainable improvements over time have cumulative benefit. Starting points:
+
+1. **Replace** refined grains with whole grains in at least half of grain servings
+2. **Add** one additional serving of vegetables per day
+3. **Swap** red meat for fish or legumes twice a week
+4. **Switch** from butter to extra-virgin olive oil for cooking
+5. **Eliminate** sugar-sweetened beverages
+
+These modest changes, maintained long-term, translate to meaningful cardiovascular risk reduction.
+
+<MedicalDisclaimer />
+0:{"rsc":["$","$1","c",{"children":[[["$","section",null,{"className":"pt-32 pb-12 bg-navy","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","span",null,{"className":"text-xs font-bold uppercase tracking-widest text-teal mb-4 block","children":"Medical Knowledge"}],["$","h1",null,{"className":"font-heading text-4xl sm:text-5xl font-bold text-white mb-4","children":"Articles & Blog"}],["$","p",null,{"className":"text-white/60 text-lg max-w-xl","children":"Evidence-based medical insights for patients, carers, and healthcare professionals."}]]}]}],["$","section",null,{"className":"py-12 bg-[var(--bg)]","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","$L2",null,{"articles":[{"slug":"understanding-hypertension","frontmatter":{"title":"Understanding Hypertension: A Comprehensive Guide for Patients","date":"2026-03-28","category":"Cardiology","excerpt":"Hypertension affects over 1.28 billion adults worldwide. This guide explains what high blood pressure is, why it matters, and what you can do about it.","featured":true,"image":"","tags":["hypertension","blood pressure","cardiovascular","prevention"]},"content":"$3","readTime":4},{"slug":"diabetes-prevention-guide","frontmatter":{"title":"Preventing Type 2 Diabetes: Evidence-Based Strategies That Work","date":"2026-03-10","category":"Endocrinology","excerpt":"Type 2 diabetes is largely preventable. Discover the interventions with the strongest evidence base for reducing your risk, from lifestyle changes to early medical management.","featured":false,"image":"","tags":["diabetes","prevention","lifestyle","nutrition","exercise"]},"content":"$4","readTime":4},{"slug":"heart-healthy-diet","frontmatter":{"title":"The Heart-Healthy Diet: What the Evidence Actually Says","date":"2026-02-15","category":"Nutrition","excerpt":"With conflicting nutrition advice everywhere, it's hard to know what truly protects your heart. This article cuts through the noise with evidence-based dietary guidance for cardiovascular health.","featured":false,"image":"","tags":["diet","nutrition","heart health","cardiovascular","prevention"]},"content":"$5","readTime":4}],"categories":["Cardiology","Endocrinology","Nutrition"]}]}]}]],["$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JlTDIiB8W9on2cmZQ1ITs"}
+6:["$","script","script-0",{"src":"/_next/static/chunks/0~fvhj.ir0yth.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

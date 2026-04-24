@@ -1,0 +1,348 @@
+1:"$Sreact.fragment"
+2:I[2764,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/02g-_jxgbljj1.js"],"GuidelineListClient"]
+7:I[97367,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+3:T1be7,
+## Scope
+
+This protocol applies to the diagnosis and pharmacological management of hypertension in adult outpatients (≥ 18 years). It does not cover hypertensive emergencies, secondary hypertension investigation, or paediatric hypertension.
+
+**Reference guideline**: 2023 ESH Guidelines for the management of arterial hypertension.
+
+---
+
+## Step 1 — Accurate Blood Pressure Measurement
+
+Correct measurement is essential to avoid misdiagnosis.
+
+**Office Blood Pressure:**
+- Patient seated, arm at heart level, 5 minutes rest before measurement
+- Use validated device with appropriate cuff size
+- Take 2 readings, 1–2 minutes apart; average both
+- If first-visit reading ≥ 140/90 mmHg, confirm on 2 further visits over weeks to months
+
+**Out-of-Office Blood Pressure (preferred):**
+- **Home BP monitoring (HBPM)**: 2 readings morning + evening for 7 days; average of days 2–7
+- **Ambulatory BP monitoring (ABPM)**: 24-hour monitoring; preferred for diagnosis in borderline cases, white-coat hypertension, and nocturnal dipping assessment
+
+<Callout type="info" title="Diagnostic Thresholds">
+- **Office BP** ≥ 140/90 mmHg on ≥ 2 separate occasions → hypertension
+- **Home BP** ≥ 135/85 mmHg → hypertension
+- **24-hour ABPM** ≥ 130/80 mmHg → hypertension
+- **Daytime ABPM** ≥ 135/85 mmHg → hypertension
+</Callout>
+
+---
+
+## Step 2 — Classification
+
+| Grade | Systolic (mmHg) | Diastolic (mmHg) |
+|---|---|---|
+| Normal | 120–129 | and 80–84 |
+| High-Normal | 130–139 | or 85–89 |
+| Grade 1 HT | 140–159 | or 90–99 |
+| Grade 2 HT | 160–179 | or 100–109 |
+| Grade 3 HT | ≥ 180 | or ≥ 110 |
+
+---
+
+## Step 3 — Initial Assessment
+
+### History
+- Duration of known hypertension
+- Previous antihypertensive treatment (agents, doses, side effects)
+- Symptoms suggestive of secondary hypertension
+- Cardiovascular risk factors (smoking, diabetes, dyslipidaemia, family history)
+- Established CVD, CKD, or target organ damage
+- Medication review (NSAIDs, OCP, decongestants, steroids, immunosuppressants)
+
+### Physical Examination
+- Blood pressure both arms (if difference > 15 mmHg, use higher arm; investigate for subclavian stenosis)
+- BMI and waist circumference
+- Fundoscopy (hypertensive retinopathy)
+- Auscultation for carotid bruits, renal bruits
+- Assessment of peripheral pulses and signs of heart failure
+
+### Investigations (All Patients)
+- **Bloods**: Full blood count, U&E, eGFR, fasting glucose, HbA1c, lipid profile, uric acid, TSH
+- **Urine**: Dipstick urinalysis; albumin-to-creatinine ratio (ACR)
+- **ECG**: 12-lead (assess for LVH, arrhythmia, prior MI)
+- **Calculated**: 10-year cardiovascular risk (SCORE2 or equivalent)
+
+<Callout type="warning" title="Suspect Secondary Hypertension If">
+- Age < 40 with Grade 2+ hypertension
+- Onset of resistant hypertension
+- Unprovoked hypokalaemia (suspect primary aldosteronism)
+- Episodic BP spikes with headache, sweating, palpitations (phaeochromocytoma)
+- Flank mass, haematuria (renal cause)
+- Onset of hypertension in pregnancy
+</Callout>
+
+---
+
+## Step 4 — Treatment Decision
+
+### Lifestyle Modification (All Grades)
+
+| Intervention | BP Reduction (systolic) |
+|---|---|
+| Sodium restriction < 2 g/day | 5–6 mmHg |
+| DASH diet | 8–14 mmHg |
+| Aerobic exercise ≥ 150 min/week | 4–9 mmHg |
+| Weight loss (per 10 kg) | 5–20 mmHg |
+| Alcohol moderation | 2–4 mmHg |
+| Smoking cessation | Variable (essential for CVD risk) |
+
+### When to Initiate Pharmacotherapy
+
+| Grade | CVD Risk | Action |
+|---|---|---|
+| High-Normal | High/Very High | Drug therapy + lifestyle |
+| Grade 1 | High | Drug therapy + lifestyle |
+| Grade 1 | Low-Moderate | 3–6 months lifestyle; add drugs if not at target |
+| Grade 2 | Any | Immediate drug therapy + lifestyle |
+| Grade 3 | Any | Immediate drug therapy + lifestyle |
+
+---
+
+## Step 5 — First-Line Drug Selection
+
+### Preferred First-Line Agents
+
+Initiating with a **single-pill combination (SPC)** of 2 agents is now preferred over monotherapy for most patients.
+
+**Preferred combination: ACE inhibitor or ARB + Calcium channel blocker (CCB)**
+
+Alternative: ACE inhibitor or ARB + Thiazide-like diuretic
+
+| Drug Class | Example | Starting Dose | Target Dose |
+|---|---|---|---|
+| ACE inhibitor | Ramipril | 2.5 mg OD | 10 mg OD |
+| ACE inhibitor | Perindopril | 4 mg OD | 8–10 mg OD |
+| ARB | Losartan | 50 mg OD | 100 mg OD |
+| ARB | Telmisartan | 40 mg OD | 80 mg OD |
+| CCB (dihydropyridine) | Amlodipine | 5 mg OD | 10 mg OD |
+| Thiazide-like diuretic | Indapamide SR | 1.5 mg OD | 1.5 mg OD |
+| Thiazide-like diuretic | Chlorthalidone | 12.5 mg OD | 25 mg OD |
+
+<Callout type="warning" title="Combination to Avoid">
+Do **not** combine an ACE inhibitor with an ARB (dual renin-angiotensin-aldosterone system blockade). This combination increases the risk of acute kidney injury and hyperkalaemia without additional blood pressure benefit.
+</Callout>
+
+### Special Populations
+
+| Population | Preferred Agent(s) |
+|---|---|
+| Diabetes | ACE inhibitor or ARB (renal protection) |
+| CKD with proteinuria | ACE inhibitor or ARB |
+| Post-MI | ACE inhibitor + beta-blocker |
+| Heart failure with reduced EF | ACE inhibitor/ARB + beta-blocker + MRA ± SGLT2i |
+| Angina | CCB or beta-blocker |
+| Pregnant/planning pregnancy | Methyldopa, labetalol, nifedipine (avoid ACEi/ARB) |
+| Elderly (> 80 years) | CCB or thiazide-like; target SBP 140–149 mmHg if tolerated |
+
+---
+
+## Step 6 — Treatment Target
+
+| Patient Group | Target BP |
+|---|---|
+| General population (18–79 years) | < 130/80 mmHg |
+| Age ≥ 80 years | SBP 130–139 mmHg |
+| Diabetes | < 130/80 mmHg (SBP ≥ 120 mmHg) |
+| CKD (without proteinuria) | 130–139 / < 90 mmHg |
+| CKD (with proteinuria) | 120–129 / < 80 mmHg |
+| Post-stroke | 120–130 / < 80 mmHg |
+
+---
+
+## Step 7 — Resistant Hypertension
+
+**Definition**: BP ≥ 140/90 mmHg on 3 or more antihypertensives at optimal doses (including a diuretic), with confirmed adherence and white-coat effect excluded.
+
+**Management steps:**
+1. Confirm diagnosis with ABPM
+2. Assess and optimise adherence
+3. Investigate for secondary causes (especially primary aldosteronism, obstructive sleep apnoea, renal artery stenosis)
+4. Add spironolactone 25–50 mg OD (first choice — Strong evidence from PATHWAY-2)
+5. Alternative add-ons: doxazosin, bisoprolol, or clonidine
+6. Refer to hypertension specialist
+
+---
+
+## Step 8 — Follow-Up
+
+| Visit | Timing | Action |
+|---|---|---|
+| 1st review | 4 weeks after initiation | Assess BP response, tolerability, electrolytes (if on ACEi/ARB + diuretic) |
+| 2nd review | 3 months | Assess target achievement; titrate or add agent |
+| Subsequent | Every 3–6 months (until stable) | BP, adherence, tolerability |
+| Annual | Once stable | BP, U&E, eGFR, urinalysis, cardiovascular risk reassessment |
+
+---
+
+## References
+
+1. 2023 ESH Guidelines for the management of arterial hypertension. *Eur Heart J.* 2024.
+2. Whelton PK et al. 2017 ACC/AHA Hypertension Guidelines. *J Am Coll Cardiol.* 2018.
+3. PATHWAY-2 Investigators. Spironolactone versus placebo, bisoprolol, and doxazosin for resistant hypertension. *Lancet.* 2015.
+4:T18b8,
+## Scope
+
+This protocol covers the pharmacological management of glycaemia and associated cardiovascular risk in adults with established type 2 diabetes mellitus (T2DM). It is aligned with the 2024 ADA Standards of Care in Diabetes.
+
+---
+
+## Diagnostic Criteria for T2DM
+
+| Test | Diabetes | Prediabetes |
+|---|---|---|
+| Fasting plasma glucose | ≥ 126 mg/dL (7.0 mmol/L) | 100–125 mg/dL |
+| 2-hr glucose (75g OGTT) | ≥ 200 mg/dL (11.1 mmol/L) | 140–199 mg/dL |
+| HbA1c | ≥ 6.5% (48 mmol/mol) | 5.7–6.4% |
+| Random plasma glucose | ≥ 200 mg/dL with symptoms | — |
+
+*Diagnosis requires two abnormal results (on same or separate samples) in asymptomatic individuals. One result suffices if classic symptoms present.*
+
+---
+
+## Initial Assessment
+
+### History
+- Symptom duration (polyuria, polydipsia, weight loss, recurrent infections)
+- Risk factors and family history
+- Current medications (steroids, antipsychotics, thiazides)
+- Lifestyle assessment: diet, physical activity, alcohol, smoking
+- Symptoms of established complications
+
+### Baseline Investigations
+
+| Investigation | Frequency |
+|---|---|
+| HbA1c | At diagnosis, then every 3 months until stable, then every 6 months |
+| Fasting lipids | At diagnosis, then annually |
+| U&E, eGFR, urine ACR | At diagnosis, then annually |
+| Liver function tests | At diagnosis, then as indicated |
+| Thyroid function (TSH) | At diagnosis |
+| ECG | At diagnosis |
+| Dilated fundoscopy | At diagnosis, then annually |
+| Foot examination | At diagnosis, then at least annually |
+
+---
+
+## Glycaemic Targets
+
+| Population | HbA1c Target |
+|---|---|
+| Most non-pregnant adults | < 7.0% (53 mmol/mol) |
+| Elderly, limited life expectancy, frailty, severe comorbidities | < 8.0–8.5% |
+| Younger adults, short disease duration, no CVD | < 6.5% if achievable without hypoglycaemia |
+| High hypoglycaemia risk | Avoid targets < 7.0% |
+
+---
+
+## Pharmacological Management
+
+### Step 1 — First-Line: Metformin + Lifestyle
+
+Metformin remains first-line unless contraindicated:
+
+| Scenario | Action |
+|---|---|
+| eGFR ≥ 45 mL/min/1.73m² | Metformin — initiate and titrate |
+| eGFR 30–44 | Continue if already on; halve dose; monitor closely |
+| eGFR < 30 | Contraindicated; discontinue |
+
+**Dosing**: Start 500 mg OD with food → titrate to 1000 mg BD over 4–8 weeks. Sustained-release formulation improves GI tolerability.
+
+### Step 2 — Add a Second Agent (if HbA1c above target at 3 months)
+
+**Prioritise by indication:**
+
+<Callout type="info" title="Agent Selection by Comorbidity">
+- **Established CVD or high cardiovascular risk** → Add GLP-1 RA (liraglutide, semaglutide) **or** SGLT2i (empagliflozin, dapagliflozin)
+- **Heart failure (HFrEF or HFpEF)** → Add SGLT2i (empagliflozin, dapagliflozin) — first choice
+- **CKD (eGFR 25–60 + ACR > 300)** → Add SGLT2i (dapagliflozin, canagliflozin) or GLP-1 RA
+- **Obesity / weight management priority** → GLP-1 RA or SGLT2i
+- **Hypoglycaemia risk** → Avoid sulphonylureas; prefer DPP-4i, GLP-1 RA, or SGLT2i
+- **Cost constraints** → Sulphonylurea (gliclazide MR preferred — lower hypoglycaemia risk)
+</Callout>
+
+### Key Second-Line Agents
+
+| Class | Drug | Dose | CV Benefit |
+|---|---|---|---|
+| GLP-1 RA | Semaglutide | 0.5–1 mg SC weekly | MACE reduction (SUSTAIN-6) |
+| GLP-1 RA | Liraglutide | 0.6–1.8 mg SC daily | MACE reduction (LEADER) |
+| GLP-1 RA | Dulaglutide | 0.75–1.5 mg SC weekly | MACE reduction (REWIND) |
+| SGLT2i | Empagliflozin | 10–25 mg OD | CV death reduction (EMPA-REG) |
+| SGLT2i | Dapagliflozin | 10 mg OD | HF hospitalisation reduction (DAPA-HF) |
+| SGLT2i | Canagliflozin | 100–300 mg OD | MACE + renal protection (CREDENCE) |
+| DPP-4i | Sitagliptin | 100 mg OD | Neutral (TECOS) |
+| DPP-4i | Vildagliptin | 50 mg BD | Neutral |
+| Sulphonylurea | Gliclazide MR | 30–120 mg OD | — |
+
+### Step 3 — Triple Therapy
+
+Combine agents from different classes. Common regimens:
+
+1. Metformin + GLP-1 RA + SGLT2i (optimal for obese patient with CVD)
+2. Metformin + DPP-4i + SGLT2i
+3. Metformin + sulphonylurea + DPP-4i or SGLT2i
+
+### Step 4 — Insulin
+
+Initiate insulin when:
+- HbA1c > 10%, OR
+- Symptomatic hyperglycaemia despite oral agents, OR
+- Significant weight loss, ketonaemia, or clinical features suggesting insulin deficiency
+
+**Typical initiation:**
+- **Basal insulin** (once-daily): Glargine U-100 or Degludec 10 units SC at bedtime
+- Titrate by 2 units every 3 days to achieve fasting glucose target (80–130 mg/dL)
+- Continue metformin and SGLT2i where possible
+
+---
+
+## Cardiovascular Risk Management
+
+<Callout type="warning" title="Cardiovascular Disease is the Leading Cause of Death in T2DM">
+Glycaemic control alone is insufficient. Comprehensive CVD risk management is essential and often more impactful than tight glycaemic targets.
+</Callout>
+
+### Blood Pressure
+- Target: < 130/80 mmHg (< 140/90 if older/frail)
+- Preferred: ACE inhibitor or ARB (especially if albuminuria present)
+
+### Lipids
+- All patients ≥ 40 years: **Statin therapy** (moderate-intensity minimum; high-intensity if ASCVD)
+- Target LDL: < 70 mg/dL (< 1.8 mmol/L) for most; < 55 mg/dL if established ASCVD
+- Add ezetimibe or PCSK9 inhibitor if target not achieved on maximum tolerated statin
+
+### Antiplatelet Therapy
+- **Aspirin 75–100 mg daily**: Established CVD (secondary prevention) — Class I
+- **Aspirin**: Primary prevention — not routinely recommended; use only in high CVD risk after shared decision-making
+
+---
+
+## Monitoring Complications
+
+| Complication | Screening Tool | Frequency |
+|---|---|---|
+| Retinopathy | Dilated fundoscopy | Annually (more frequently if present) |
+| Nephropathy | ACR, eGFR | Annually |
+| Neuropathy | 10g monofilament, vibration, ankle reflexes | Annually |
+| Peripheral arterial disease | Ankle-brachial index, doppler if symptomatic | Annually or as indicated |
+| Cardiac | 12-lead ECG, consider stress testing | At diagnosis, then as clinically indicated |
+
+---
+
+## References
+
+1. American Diabetes Association. Standards of Care in Diabetes — 2024. *Diabetes Care.* 2024;47(Suppl 1).
+2. Davies MJ et al. Management of Hyperglycemia in T2D, 2022. ADA/EASD Consensus Report. *Diabetes Care.* 2022.
+3. Marx N et al. 2023 ESC Guidelines on diabetes, pre-diabetes, and cardiovascular diseases. *Eur Heart J.* 2023.
+0:{"rsc":["$","$1","c",{"children":[[["$","section",null,{"className":"pt-32 pb-12 bg-navy","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","span",null,{"className":"text-xs font-bold uppercase tracking-widest text-teal mb-4 block","children":"Clinical Resources"}],["$","h1",null,{"className":"font-heading text-4xl sm:text-5xl font-bold text-white mb-4","children":"Medical Guidelines"}],["$","p",null,{"className":"text-white/60 text-lg max-w-xl","children":"Evidence-based clinical guidelines and treatment protocols for healthcare professionals."}],["$","div",null,{"className":"mt-4 text-amber-300 text-sm","children":"⚠ For healthcare professionals. Individualize patient treatment based on clinical judgment."}]]}]}],["$","section",null,{"className":"py-12 bg-[var(--bg)]","children":["$","div",null,{"className":"max-w-5xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","$L2",null,{"guidelines":[{"slug":"hypertension-management","frontmatter":{"title":"Hypertension Management Protocol","category":"Cardiology","lastUpdated":"2026-03-15","description":"Step-by-step approach to diagnosing and managing hypertension in adult outpatients","audience":"healthcare-professionals"},"content":"$3","readTime":6},{"slug":"diabetes-type2-protocol","frontmatter":{"title":"Type 2 Diabetes Mellitus — Management Protocol","category":"Endocrinology","lastUpdated":"2026-02-20","description":"Comprehensive protocol for glycaemic management, cardiovascular risk reduction, and complication prevention in T2DM","audience":"healthcare-professionals"},"content":"$4","readTime":6}],"categories":["Cardiology","Endocrinology"]}]}]}]],["$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JlTDIiB8W9on2cmZQ1ITs"}
+5:["$","script","script-0",{"src":"/_next/static/chunks/02g-_jxgbljj1.js","async":true}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

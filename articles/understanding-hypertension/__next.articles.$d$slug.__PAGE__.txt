@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+2:I[11176,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"ReadingProgress"]
+3:I[58541,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"default"]
+4:I[93127,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"TableOfContents"]
+21:I[97367,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js"],"OutletBoundary"]
+22:"$Sreact.suspense"
+24:I[87661,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"ShareButtons"]
+25:I[27993,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/16eulqzbvqkx7.js"],"DoctorPhoto"]
+5:T138f,
+## What Is Hypertension?
+
+Hypertension — commonly known as high blood pressure — is a condition in which the force of blood against your artery walls is consistently too high. Blood pressure is measured in millimetres of mercury (mmHg) and recorded as two numbers:
+
+- **Systolic pressure** (top number): pressure when your heart beats
+- **Diastolic pressure** (bottom number): pressure when your heart rests between beats
+
+Normal blood pressure is considered **less than 120/80 mmHg**.
+
+<Callout type="info" title="Blood Pressure Classification (ACC/AHA 2017)">
+- **Normal**: < 120/80 mmHg
+- **Elevated**: 120–129 / < 80 mmHg
+- **Stage 1 Hypertension**: 130–139 / 80–89 mmHg
+- **Stage 2 Hypertension**: ≥ 140 / ≥ 90 mmHg
+- **Hypertensive Crisis**: > 180 / > 120 mmHg — seek emergency care immediately
+</Callout>
+
+## Why Is Hypertension Dangerous?
+
+Hypertension is called the "silent killer" because most people experience no symptoms until serious damage has occurred. Chronically elevated blood pressure:
+
+1. **Damages artery walls** — creating sites for plaque buildup (atherosclerosis)
+2. **Overloads the heart** — leading to left ventricular hypertrophy and eventual heart failure
+3. **Strains the kidneys** — leading to chronic kidney disease
+4. **Threatens the brain** — increasing risk of stroke and vascular dementia
+5. **Damages blood vessels in the eyes** — potentially causing vision loss
+
+## Causes and Risk Factors
+
+### Primary (Essential) Hypertension
+Over 90% of hypertension cases have no single identifiable cause. Risk factors include:
+
+- Family history of hypertension
+- Age (risk increases with age)
+- Excess body weight or obesity
+- Sedentary lifestyle
+- High-sodium diet
+- Tobacco use
+- Excessive alcohol consumption
+- Chronic stress
+
+### Secondary Hypertension
+About 5–10% of cases are caused by an underlying condition:
+
+- Chronic kidney disease
+- Primary aldosteronism (adrenal gland disorder)
+- Obstructive sleep apnoea
+- Thyroid or parathyroid disease
+- Certain medications (NSAIDs, oral contraceptives, decongestants)
+
+<Callout type="warning" title="When to Seek Immediate Care">
+If your blood pressure exceeds 180/120 mmHg AND you experience chest pain, shortness of breath, severe headache, visual changes, or neurological symptoms, seek emergency care immediately. This constitutes a hypertensive emergency.
+</Callout>
+
+## Diagnosis
+
+A single elevated reading does not diagnose hypertension. Your doctor will:
+
+1. Take multiple readings on separate occasions
+2. Have you measure blood pressure at home (home blood pressure monitoring)
+3. May perform 24-hour ambulatory blood pressure monitoring (ABPM)
+4. Investigate for secondary causes if clinically indicated
+
+## Treatment Approaches
+
+### Lifestyle Modifications (First-Line for All Patients)
+
+| Intervention | Expected Reduction |
+|---|---|
+| DASH diet | 8–14 mmHg |
+| Sodium restriction (< 2.3 g/day) | 2–8 mmHg |
+| Regular aerobic exercise | 4–9 mmHg |
+| Weight loss (per 10 kg lost) | 5–20 mmHg |
+| Alcohol reduction | 2–4 mmHg |
+| Smoking cessation | Variable but essential |
+
+### Pharmacological Treatment
+
+For Stage 2 hypertension or high cardiovascular risk, medication is added alongside lifestyle changes. Common first-line agents include:
+
+- **ACE inhibitors or ARBs** (e.g., ramipril, losartan) — particularly beneficial in diabetic patients
+- **Calcium channel blockers** (e.g., amlodipine) — effective across all groups
+- **Thiazide diuretics** (e.g., indapamide, chlorthalidone) — particularly effective in elderly patients
+
+Most patients require 2 or more medications to achieve adequate control.
+
+<Callout type="tip" title="The HEARTS Bundle">
+The WHO HEARTS Technical Package provides a proven pathway to improved hypertension control:
+**H**ealthy lifestyle counselling • **E**vidence-based treatment protocols • **A**ccess to essential medicines • **R**isk-based cardiovascular management • **T**eam-based care • **S**ystems for monitoring
+</Callout>
+
+## Living With Hypertension
+
+Hypertension is a lifelong condition requiring continuous management. Keys to success:
+
+- **Adhere to medications** — do not stop without consulting your doctor, even if you feel well
+- **Monitor at home** — keep a blood pressure diary to share with your healthcare team
+- **Attend regular follow-up** — blood pressure targets and treatment may need adjustment over time
+- **Manage other risk factors** — diabetes, high cholesterol, and smoking multiply cardiovascular risk
+
+## Conclusion
+
+Hypertension is highly prevalent, often asymptomatic, and — critically — highly treatable. With appropriate lifestyle changes and, when necessary, evidence-based medications, blood pressure can be controlled in the vast majority of patients, dramatically reducing the risk of heart attack, stroke, and premature death.
+
+If you have concerns about your blood pressure, do not hesitate to schedule an appointment for a comprehensive assessment.
+
+<MedicalDisclaimer />
+0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","section",null,{"className":"pt-32 pb-12 bg-navy","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","div",null,{"className":"mb-4","children":["$","span",null,{"className":"inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal/10 text-teal","children":"Cardiology"}]}],["$","h1",null,{"className":"font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6","children":"Understanding Hypertension: A Comprehensive Guide for Patients"}],["$","p",null,{"className":"text-white/60 text-lg mb-8","children":"Hypertension affects over 1.28 billion adults worldwide. This guide explains what high blood pressure is, why it matters, and what you can do about it."}],["$","div",null,{"className":"flex flex-wrap items-center gap-5 text-sm text-white/50","children":[["$","span",null,{"className":"flex items-center gap-2","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2","key":"975kel"}],["circle",{"cx":"12","cy":"7","r":"4","key":"17ys0d"}]],"className":"lucide-user w-4 h-4","aria-hidden":true}],"Dr. Kisan Nepali"]}],["$","span",null,{"className":"flex items-center gap-2","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M8 2v4","key":"1cmpym"}],["path",{"d":"M16 2v4","key":"4m81vk"}],["rect",{"width":"18","height":"18","x":"3","y":"4","rx":"2","key":"1hopcy"}],["path",{"d":"M3 10h18","key":"8toen8"}]],"className":"lucide-calendar w-4 h-4","aria-hidden":true}],"March 28, 2026"]}],["$","span",null,{"className":"flex items-center gap-2","children":[["$","$L3",null,{"iconNode":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 6v6l4 2","key":"mmk7yg"}]],"className":"lucide-clock w-4 h-4","aria-hidden":true}],4," min read"]}]]}]]}]}],["$","section",null,{"className":"py-12 bg-[var(--bg)]","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","div",null,{"className":"flex gap-10 xl:gap-16","children":[["$","$L4",null,{"content":"$5"}],"$L6"]}]}]}],false],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JlTDIiB8W9on2cmZQ1ITs"}
+6:["$","article",null,{"className":"flex-1 min-w-0","children":["",["$","div",null,{"className":"prose prose-lg max-w-none","children":[["$","h2",null,{"children":"What Is Hypertension?"}],"\n",["$","p",null,{"children":"Hypertension — commonly known as high blood pressure — is a condition in which the force of blood against your artery walls is consistently too high. Blood pressure is measured in millimetres of mercury (mmHg) and recorded as two numbers:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Systolic pressure"}]," (top number): pressure when your heart beats"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Diastolic pressure"}]," (bottom number): pressure when your heart rests between beats"]}],"\n"]}],"\n",["$","p",null,{"children":["Normal blood pressure is considered ",["$","strong",null,{"children":"less than 120/80 mmHg"}],"."]}],"\n",["$","div",null,{"className":"my-6 rounded-xl border-l-4 p-4 border-blue-500 bg-blue-50 dark:bg-blue-900/20","role":"note","children":[["$","div",null,{"className":"flex items-center gap-2 font-semibold text-sm mb-2 text-blue-700 dark:text-blue-400","children":[["$","$L3",null,{"iconNode":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]],"className":"lucide-info w-5 h-5"}],"Blood Pressure Classification (ACC/AHA 2017)"]}],["$","div",null,{"className":"text-sm leading-relaxed text-blue-800 dark:text-blue-300","children":["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Normal"}],": < 120/80 mmHg"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Elevated"}],": 120–129 / < 80 mmHg"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Stage 1 Hypertension"}],": 130–139 / 80–89 mmHg"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Stage 2 Hypertension"}],": ≥ 140 / ≥ 90 mmHg"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Hypertensive Crisis"}],": > 180 / > 120 mmHg — seek emergency care immediately"]}],"\n"]}]}]]}],"\n",["$","h2",null,{"children":"Why Is Hypertension Dangerous?"}],"\n",["$","p",null,{"children":"Hypertension is called the \"silent killer\" because most people experience no symptoms until serious damage has occurred. Chronically elevated blood pressure:"}],"\n",["$","ol",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Damages artery walls"}]," — creating sites for plaque buildup (atherosclerosis)"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Overloads the heart"}]," — leading to left ventricular hypertrophy and eventual heart failure"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Strains the kidneys"}]," — leading to chronic kidney disease"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Threatens the brain"}]," — increasing risk of stroke and vascular dementia"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Damages blood vessels in the eyes"}]," — potentially causing vision loss"]}],"\n"]}],"\n",["$","h2",null,{"children":"Causes and Risk Factors"}],"\n",["$","h3",null,{"children":"Primary (Essential) Hypertension"}],"\n",["$","p",null,{"children":"Over 90% of hypertension cases have no single identifiable cause. Risk factors include:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":"Family history of hypertension"}],"\n",["$","li",null,{"children":"Age (risk increases with age)"}],"\n",["$","li",null,{"children":"Excess body weight or obesity"}],"\n",["$","li",null,{"children":"Sedentary lifestyle"}],"\n",["$","li",null,{"children":"High-sodium diet"}],"\n",["$","li",null,{"children":"Tobacco use"}],"\n",["$","li",null,{"children":"Excessive alcohol consumption"}],"\n",["$","li",null,{"children":"Chronic stress"}],"\n"]}],"\n",["$","h3",null,{"children":"Secondary Hypertension"}],"\n",["$","p",null,{"children":"About 5–10% of cases are caused by an underlying condition:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":"Chronic kidney disease"}],"\n",["$","li",null,{"children":"Primary aldosteronism (adrenal gland disorder)"}],"\n",["$","li",null,{"children":"Obstructive sleep apnoea"}],"\n",["$","li",null,{"children":"Thyroid or parathyroid disease"}],"\n","$L9","\n"]}],"\n","$La","\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c"]}],"$L1d","$L1e","$L1f","$L20"]}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/16eulqzbvqkx7.js","async":true}]
+8:["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+9:["$","li",null,{"children":"Certain medications (NSAIDs, oral contraceptives, decongestants)"}]
+a:["$","div",null,{"className":"my-6 rounded-xl border-l-4 p-4 border-amber-500 bg-amber-50 dark:bg-amber-900/20","role":"alert","children":[["$","div",null,{"className":"flex items-center gap-2 font-semibold text-sm mb-2 text-amber-700 dark:text-amber-400","children":[["$","$L3",null,{"iconNode":[["path",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3","key":"wmoenq"}],["path",{"d":"M12 9v4","key":"juzpu7"}],["path",{"d":"M12 17h.01","key":"p32p05"}]],"className":"lucide-triangle-alert w-5 h-5"}],"When to Seek Immediate Care"]}],["$","div",null,{"className":"text-sm leading-relaxed text-amber-800 dark:text-amber-300","children":["$","p",null,{"children":"If your blood pressure exceeds 180/120 mmHg AND you experience chest pain, shortness of breath, severe headache, visual changes, or neurological symptoms, seek emergency care immediately. This constitutes a hypertensive emergency."}]}]]}]
+b:["$","h2",null,{"children":"Diagnosis"}]
+c:["$","p",null,{"children":"A single elevated reading does not diagnose hypertension. Your doctor will:"}]
+d:["$","ol",null,{"children":["\n",["$","li",null,{"children":"Take multiple readings on separate occasions"}],"\n",["$","li",null,{"children":"Have you measure blood pressure at home (home blood pressure monitoring)"}],"\n",["$","li",null,{"children":"May perform 24-hour ambulatory blood pressure monitoring (ABPM)"}],"\n",["$","li",null,{"children":"Investigate for secondary causes if clinically indicated"}],"\n"]}]
+e:["$","h2",null,{"children":"Treatment Approaches"}]
+f:["$","h3",null,{"children":"Lifestyle Modifications (First-Line for All Patients)"}]
+10:["$","p",null,{"children":"| Intervention | Expected Reduction |\n|---|---|\n| DASH diet | 8–14 mmHg |\n| Sodium restriction (< 2.3 g/day) | 2–8 mmHg |\n| Regular aerobic exercise | 4–9 mmHg |\n| Weight loss (per 10 kg lost) | 5–20 mmHg |\n| Alcohol reduction | 2–4 mmHg |\n| Smoking cessation | Variable but essential |"}]
+11:["$","h3",null,{"children":"Pharmacological Treatment"}]
+12:["$","p",null,{"children":"For Stage 2 hypertension or high cardiovascular risk, medication is added alongside lifestyle changes. Common first-line agents include:"}]
+13:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"ACE inhibitors or ARBs"}]," (e.g., ramipril, losartan) — particularly beneficial in diabetic patients"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Calcium channel blockers"}]," (e.g., amlodipine) — effective across all groups"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Thiazide diuretics"}]," (e.g., indapamide, chlorthalidone) — particularly effective in elderly patients"]}],"\n"]}]
+14:["$","p",null,{"children":"Most patients require 2 or more medications to achieve adequate control."}]
+15:["$","div",null,{"className":"my-6 rounded-xl border-l-4 p-4 border-teal bg-teal/5","role":"note","children":[["$","div",null,{"className":"flex items-center gap-2 font-semibold text-sm mb-2 text-teal","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5","key":"1gvzjb"}],["path",{"d":"M9 18h6","key":"x1upvd"}],["path",{"d":"M10 22h4","key":"ceow96"}]],"className":"lucide-lightbulb w-5 h-5"}],"The HEARTS Bundle"]}],["$","div",null,{"className":"text-sm leading-relaxed text-teal-dark dark:text-teal-light","children":["$","p",null,{"children":["The WHO HEARTS Technical Package provides a proven pathway to improved hypertension control:\n",["$","strong",null,{"children":"H"}],"ealthy lifestyle counselling • ",["$","strong",null,{"children":"E"}],"vidence-based treatment protocols • ",["$","strong",null,{"children":"A"}],"ccess to essential medicines • ",["$","strong",null,{"children":"R"}],"isk-based cardiovascular management • ",["$","strong",null,{"children":"T"}],"eam-based care • ",["$","strong",null,{"children":"S"}],"ystems for monitoring"]}]}]]}]
+16:["$","h2",null,{"children":"Living With Hypertension"}]
+17:["$","p",null,{"children":"Hypertension is a lifelong condition requiring continuous management. Keys to success:"}]
+18:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Adhere to medications"}]," — do not stop without consulting your doctor, even if you feel well"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Monitor at home"}]," — keep a blood pressure diary to share with your healthcare team"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Attend regular follow-up"}]," — blood pressure targets and treatment may need adjustment over time"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Manage other risk factors"}]," — diabetes, high cholesterol, and smoking multiply cardiovascular risk"]}],"\n"]}]
+19:["$","h2",null,{"children":"Conclusion"}]
+1a:["$","p",null,{"children":"Hypertension is highly prevalent, often asymptomatic, and — critically — highly treatable. With appropriate lifestyle changes and, when necessary, evidence-based medications, blood pressure can be controlled in the vast majority of patients, dramatically reducing the risk of heart attack, stroke, and premature death."}]
+1b:["$","p",null,{"children":"If you have concerns about your blood pressure, do not hesitate to schedule an appointment for a comprehensive assessment."}]
+1c:["$","aside",null,{"className":"mt-10 flex gap-3 rounded-xl border border-amber-200 bg-amber-50 dark:border-amber-900/40 dark:bg-amber-900/10 p-4","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z","key":"oel41y"}],["path",{"d":"M12 8v4","key":"1got3b"}],["path",{"d":"M12 16h.01","key":"1drbdi"}]],"className":"lucide-shield-alert w-5 h-5 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400","aria-hidden":true}],["$","p",null,{"className":"text-sm text-amber-800 dark:text-amber-300 leading-relaxed","children":[["$","strong",null,{"className":"font-semibold","children":"Disclaimer:"}]," ","This content is for informational and educational purposes only. It does not constitute medical advice and should not replace consultation with a qualified healthcare professional."]}]]}]
+1d:["$","div",null,{"className":"mt-10 flex flex-wrap gap-2","children":[["$","span","hypertension",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","hypertension"]}],["$","span","blood pressure",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","blood pressure"]}],["$","span","cardiovascular",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","cardiovascular"]}],["$","span","prevention",{"className":"px-3 py-1 rounded-full text-xs border border-[var(--card-border)] text-[var(--muted-fg)]","children":["#","prevention"]}]]}]
+1e:["$","div",null,{"className":"mt-10 pt-8 border-t border-[var(--card-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4","children":["$","$L24",null,{"title":"Understanding Hypertension: A Comprehensive Guide for Patients","url":"https://www.drkisannepali.gov.np/articles/understanding-hypertension"}]}]
+1f:["$","div",null,{"className":"mt-10 rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] p-6 flex gap-5 items-center","children":[["$","div",null,{"className":"w-16 h-16 rounded-full overflow-hidden border-2 border-teal/30 shrink-0","children":["$","$L25",null,{"src":"/images/doctor.svg","alt":"Dr. Kisan Nepali","rounded":"full","className":"w-16 h-16"}]}],["$","div",null,{"children":[["$","div",null,{"className":"font-heading font-bold text-[var(--fg)]","children":"Dr. Kisan Nepali"}],["$","div",null,{"className":"text-sm text-teal mb-1","children":"MD, MS (Orthopaedics), FIOS"}],["$","p",null,{"className":"text-xs text-[var(--muted-fg)] leading-relaxed","children":["Orthopaedic Surgery"," — ","Dedicated to Evidence-Based Patient Care"]}]]}]]}]
+20:["$","aside",null,{"className":"mt-10 flex gap-3 rounded-xl border border-amber-200 bg-amber-50 dark:border-amber-900/40 dark:bg-amber-900/10 p-4","children":[["$","$L3",null,{"iconNode":"$1c:props:children:0:props:iconNode","className":"lucide-shield-alert w-5 h-5 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400","aria-hidden":true}],["$","p",null,{"className":"text-sm text-amber-800 dark:text-amber-300 leading-relaxed","children":[["$","strong",null,{"className":"font-semibold","children":"Disclaimer:"}]," ","This content is for informational and educational purposes only. It does not constitute medical advice and should not replace consultation with a qualified healthcare professional."]}]]}]
+23:null

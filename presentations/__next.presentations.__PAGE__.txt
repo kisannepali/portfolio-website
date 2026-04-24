@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+2:I[60432,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js","/_next/static/chunks/02iru0zg3vrxj.js"],"PresentationListClient"]
+7:I[97367,["/_next/static/chunks/0b~ahr2af-7v-.js","/_next/static/chunks/00-csyj9a6t-x.js","/_next/static/chunks/0pb099z6s~mhd.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+3:T5ea,
+## Overview
+
+This presentation was delivered at the National Cardiology Conference of Nepal, Kathmandu, February 2026.
+
+It covers the evolving landscape of cardiac imaging with a focus on technologies that are transforming how we assess, diagnose, and monitor cardiovascular disease in clinical practice.
+
+## Key Topics Covered
+
+1. **AI-Enhanced Echocardiography** — automated left ventricular function quantification, strain analysis, and automated valve assessment using machine learning algorithms
+2. **Cardiac MRI in Clinical Practice** — practical applications in cardiomyopathy, viability assessment, and congenital heart disease
+3. **CT Coronary Angiography** — updated evidence on CCTA for stable chest pain (PROMISE and SCOT-HEART trials)
+4. **Multimodality Imaging** — integrating echo, CMR, and CT for complex valvular heart disease management
+5. **Point-of-Care Ultrasound (POCUS)** — role in emergency and acute cardiac settings
+
+## Clinical Takeaways
+
+- AI-assisted echocardiography reduces inter-observer variability and enables automated screening for reduced EF — ready for routine clinical deployment
+- CMR remains the gold standard for myocardial characterisation (fibrosis, inflammation, infiltration) and should be standard workup in new cardiomyopathy
+- CCTA is now guideline-recommended (ESC 2019) as a first-line test in stable chest pain with intermediate pre-test probability
+- Integrated multimodality approach is essential for surgical planning in complex valvular disease
+4:T710,
+## Overview
+
+Delivered at the South Asian Diabetes Symposium, Kathmandu, November 2025.
+
+This presentation reviews the paradigm shift in T2DM management — from purely glucose-centric approaches to a cardiorenal protection framework driven by landmark cardiovascular outcome trials (CVOTs).
+
+## Key Topics Covered
+
+1. **The CVOT Revolution** — How EMPA-REG OUTCOME, LEADER, DECLARE-TIMI, CREDENCE, and DAPA-HF changed the treatment algorithm
+2. **GLP-1 Receptor Agonists in Practice** — Selection, dosing, side effect management, and cost-effectiveness in South Asian practice
+3. **SGLT2 Inhibitors Beyond Diabetes** — Heart failure, CKD, obesity — an expanding indication base
+4. **South Asian-Specific Considerations** — Higher cardiovascular risk at lower BMI, predominance of abdominal obesity, younger age of onset
+5. **Practical Implementation** — Formulary challenges, monitoring requirements, and patient education strategies
+6. **Combination Therapy Strategies** — Early combination therapy to overcome clinical inertia
+
+## Key Evidence Discussed
+
+- **EMPA-REG OUTCOME**: Empagliflozin reduced CV death by 38% in T2DM with established CVD
+- **DAPA-HF**: Dapagliflozin reduced HF hospitalisation + CV death in HFrEF (both with and without T2DM)
+- **CANVAS and CREDENCE**: Canagliflozin renal protection
+- **LEADER and SUSTAIN-6**: Liraglutide and semaglutide MACE reduction
+- **STEP trials**: Semaglutide 2.4 mg for obesity — 15% weight loss
+
+## Conclusion
+
+The 2024 ADA/EASD consensus algorithm now mandates agent selection based on **comorbidity profile** (CVD, HF, CKD, obesity) rather than HbA1c alone. GLP-1 RAs and SGLT2is are now essential therapeutic tools beyond glucose-lowering. Implementation challenges in resource-limited settings remain a priority area for advocacy.
+0:{"rsc":["$","$1","c",{"children":[[["$","section",null,{"className":"pt-32 pb-12 bg-navy","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","span",null,{"className":"text-xs font-bold uppercase tracking-widest text-teal mb-4 block","children":"Academic Work"}],["$","h1",null,{"className":"font-heading text-4xl sm:text-5xl font-bold text-white mb-4","children":"Presentations"}],["$","p",null,{"className":"text-white/60 text-lg max-w-xl","children":"Medical presentations delivered at conferences, seminars, and educational events."}]]}]}],["$","section",null,{"className":"py-12 bg-[var(--bg)]","children":["$","div",null,{"className":"max-w-5xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","$L2",null,{"presentations":[{"slug":"cardiac-imaging-advances","frontmatter":{"title":"Advances in Cardiac Imaging 2026","date":"2026-02-20","event":"National Cardiology Conference of Nepal","description":"A comprehensive overview of emerging cardiac imaging technologies including AI-enhanced echocardiography, cardiac MRI applications, and multimodality imaging strategies in complex valvular disease.","embedType":"pdf","embedUrl":"","pdfUrl":"","tags":["cardiology","imaging","echocardiography","cardiac MRI","diagnostics"],"thumbnail":""},"content":"$3","readTime":2},{"slug":"diabetes-management-updates","frontmatter":{"title":"Contemporary Diabetes Management: Beyond Glycaemic Control","date":"2025-11-15","event":"South Asian Diabetes Symposium, Kathmandu","description":"Updated strategies in type 2 diabetes management with a focus on cardiorenal outcomes, novel therapies including GLP-1 receptor agonists and SGLT2 inhibitors, and practical implementation challenges in South Asian populations.","embedType":"pdf","embedUrl":"","pdfUrl":"","tags":["diabetes","cardiology","endocrinology","GLP-1","SGLT2 inhibitors"],"thumbnail":""},"content":"$4","readTime":2}],"tags":["cardiology","imaging","echocardiography","cardiac MRI","diagnostics","diabetes","endocrinology","GLP-1","SGLT2 inhibitors"]}]}]}]],["$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JlTDIiB8W9on2cmZQ1ITs"}
+5:["$","script","script-0",{"src":"/_next/static/chunks/02iru0zg3vrxj.js","async":true}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

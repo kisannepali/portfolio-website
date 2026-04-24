@@ -1,0 +1,97 @@
+---
+title: "CHA₂DS₂-VASc Score"
+category: "Cardiology"
+type: "scoring-system"
+description: "Stroke risk stratification in non-valvular atrial fibrillation to guide anticoagulation decisions"
+interactive: true
+criteria:
+  - label: "Congestive Heart Failure (or LVEF < 40%)"
+    points: 1
+  - label: "Hypertension"
+    points: 1
+  - label: "Age ≥ 75 years"
+    points: 2
+  - label: "Diabetes Mellitus"
+    points: 1
+  - label: "Stroke / TIA / Thromboembolism (prior history)"
+    points: 2
+  - label: "Vascular Disease (prior MI, peripheral artery disease, or aortic plaque)"
+    points: 1
+  - label: "Age 65–74 years"
+    points: 1
+  - label: "Sex Category (Female)"
+    points: 1
+interpretations:
+  - range: [0, 0]
+    risk: "Low"
+    color: "green"
+    recommendation: "Anticoagulation not recommended. No antithrombotic therapy preferred."
+  - range: [1, 1]
+    risk: "Low-Moderate"
+    color: "yellow"
+    recommendation: "Anticoagulation should be considered (shared decision-making). Females with score of 1 attributable solely to sex — do not anticoagulate."
+  - range: [2, 9]
+    risk: "Moderate-High"
+    color: "red"
+    recommendation: "Oral anticoagulation recommended. Prefer NOAC over VKA if eligible."
+---
+
+## Clinical Background
+
+The CHA₂DS₂-VASc score is a validated clinical prediction tool used to estimate annual stroke risk in patients with **non-valvular atrial fibrillation (AF)**. It was developed to refine the earlier CHADS₂ score, particularly to identify truly low-risk patients who do not require anticoagulation.
+
+## Interpreting the Score
+
+| Score | Annual Stroke Risk | Recommendation |
+|---|---|---|
+| 0 | ~0% | No anticoagulation; no antithrombotic therapy |
+| 1 | ~1.3% | Consider anticoagulation (discuss with patient) |
+| 2 | ~2.2% | Anticoagulate |
+| 3 | ~3.2% | Anticoagulate |
+| 4 | ~4.0% | Anticoagulate |
+| ≥ 5 | > 6.7% | Anticoagulate |
+
+## Important Clinical Nuances
+
+<Callout type="warning" title="Female Sex as a Risk Modifier">
+A score of 1 attributable **solely to female sex** should NOT trigger anticoagulation. Female sex is a stroke risk modifier, not an independent risk factor. Anticoagulation is recommended for women with a score ≥ 2.
+</Callout>
+
+<Callout type="info" title="Valvular AF">
+CHA₂DS₂-VASc does **not** apply to **valvular AF** (rheumatic mitral stenosis, mechanical prosthetic heart valve). These patients require anticoagulation regardless of score — warfarin is preferred (NOACs are not approved in this setting).
+</Callout>
+
+## Anticoagulation Options
+
+For patients in whom anticoagulation is recommended:
+
+**Non-vitamin K Oral Anticoagulants (NOACs — preferred):**
+
+| Drug | Dose (standard) | Dose (reduced — criteria apply) |
+|---|---|---|
+| Apixaban | 5 mg BD | 2.5 mg BD (if ≥ 2 of: age ≥ 80, weight ≤ 60 kg, creatinine ≥ 133 µmol/L) |
+| Rivaroxaban | 20 mg OD with evening meal | 15 mg OD if eGFR 15–49 |
+| Dabigatran | 150 mg BD | 110 mg BD (age ≥ 80, high bleeding risk, or drug interactions) |
+| Edoxaban | 60 mg OD | 30 mg OD (eGFR 15–50, weight ≤ 60 kg, or verapamil/quinidine) |
+
+**Vitamin K Antagonist:**
+- Warfarin (target INR 2.0–3.0) — use if NOAC contraindicated (severe renal impairment, valvular AF, antiphospholipid syndrome)
+
+## Bleeding Risk Assessment
+
+Anticoagulation decisions must balance stroke and bleeding risk. Use **HAS-BLED score** to identify and address modifiable bleeding risk factors:
+
+- **H** — Hypertension (uncontrolled SBP > 160 mmHg)
+- **A** — Abnormal renal or liver function
+- **S** — Stroke history
+- **B** — Bleeding history or predisposition
+- **L** — Labile INR (time in therapeutic range < 60%)
+- **E** — Elderly (age > 65)
+- **D** — Drugs (antiplatelets, NSAIDs) or excess alcohol
+
+A high HAS-BLED score (≥ 3) should prompt correction of modifiable factors, **not** routine withholding of anticoagulation in patients who need it.
+
+## References
+
+1. Lip GYH et al. Refining clinical risk stratification for predicting stroke and thromboembolism in AF using a novel risk factor-based approach. *Chest.* 2010.
+2. Hindricks G et al. 2020 ESC Guidelines for AF. *Eur Heart J.* 2021.

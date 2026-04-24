@@ -1,0 +1,109 @@
+---
+title: "Wells Score for DVT"
+category: "Vascular Medicine"
+type: "scoring-system"
+description: "Pre-test probability assessment for deep vein thrombosis to guide investigation strategy"
+interactive: true
+criteria:
+  - label: "Active cancer (treatment ongoing, within 6 months, or palliative)"
+    points: 1
+  - label: "Paralysis, paresis, or recent plaster immobilisation of lower extremities"
+    points: 1
+  - label: "Recently bedridden ≥ 3 days or major surgery within 12 weeks requiring general or regional anaesthesia"
+    points: 1
+  - label: "Localised tenderness along the distribution of the deep venous system"
+    points: 1
+  - label: "Entire leg swollen"
+    points: 1
+  - label: "Calf swelling ≥ 3 cm larger than asymptomatic side (measured 10 cm below tibial tuberosity)"
+    points: 1
+  - label: "Pitting oedema confined to the symptomatic leg"
+    points: 1
+  - label: "Collateral superficial veins (non-varicose)"
+    points: 1
+  - label: "Previously documented DVT"
+    points: 1
+  - label: "Alternative diagnosis at least as likely as DVT"
+    points: -2
+interpretations:
+  - range: [-2, 1]
+    risk: "Low Probability"
+    color: "green"
+    recommendation: "D-dimer first. If negative, DVT excluded. If positive, proceed to ultrasound."
+  - range: [2, 2]
+    risk: "Moderate Probability"
+    color: "yellow"
+    recommendation: "Proximal leg ultrasound. If negative, D-dimer; if D-dimer negative, DVT excluded. If D-dimer positive, repeat ultrasound in 1 week."
+  - range: [3, 11]
+    risk: "High Probability"
+    color: "red"
+    recommendation: "Proximal leg ultrasound. If negative, consider serial ultrasound or venography. D-dimer alone insufficient to exclude DVT."
+---
+
+## Background
+
+The Wells Clinical Prediction Rule for DVT (also known as the Wells Score or Wells Criteria) is the most widely validated tool for estimating pre-test probability of deep vein thrombosis. It was developed by Dr. Philip Wells and colleagues and published in 1997, with subsequent validations in large prospective cohorts.
+
+## Investigation Algorithm
+
+### Low Pre-test Probability (Score ≤ 1)
+
+1. **D-dimer (high-sensitivity)**
+   - Negative: DVT excluded — no further imaging required
+   - Positive (≥ 500 µg/L): Proceed to proximal compression ultrasound
+
+### Moderate Pre-test Probability (Score 2)
+
+1. **Proximal compression ultrasound**
+   - Positive: DVT confirmed — treat
+   - Negative: Check D-dimer
+     - D-dimer negative: DVT excluded
+     - D-dimer positive: Repeat ultrasound in 5–7 days
+
+### High Pre-test Probability (Score ≥ 3)
+
+1. **Proximal compression ultrasound**
+   - Positive: DVT confirmed — treat
+   - Negative: Serial ultrasound at 5–7 days (D-dimer less useful in this group)
+   - If clinical suspicion remains high and ultrasound negative: Consider CT venography or MR venography
+
+<Callout type="warning" title="D-Dimer Limitations">
+D-dimer has **high sensitivity but low specificity**. False positives occur in:
+- Age > 50 (age-adjusted threshold = age × 10 µg/L in patients > 50 years)
+- Pregnancy
+- Active malignancy
+- Post-surgery, trauma, infection, inflammatory states
+- Hospitalised patients
+
+In high pre-test probability patients, a positive D-dimer adds little information — proceed directly to imaging.
+</Callout>
+
+<Callout type="info" title="Age-Adjusted D-Dimer Threshold">
+For patients aged ≥ 50 years with low-moderate pre-test probability, use an age-adjusted threshold:
+**Age × 10 µg/L** (e.g., for a 70-year-old: 700 µg/L)
+
+This approach (validated in ADJUST-PE study) reduces unnecessary imaging without missing clinically significant thrombosis.
+</Callout>
+
+## Anticoagulation if DVT Confirmed
+
+### Duration
+- **Provoked DVT** (after surgery, trauma, immobilisation): 3 months
+- **Unprovoked proximal DVT**: ≥ 3 months; consider extended anticoagulation based on recurrence risk and bleeding risk
+- **Unprovoked distal DVT (calf)**: 3 months (or surveillance if low recurrence risk and mild symptoms)
+- **DVT in setting of active cancer**: Extended treatment preferred; LMWH or DOACs (rivaroxaban, apixaban)
+
+### Drug Choice
+| Agent | Route | Notes |
+|---|---|---|
+| Rivaroxaban | Oral | 15 mg BD × 21 days, then 20 mg OD |
+| Apixaban | Oral | 10 mg BD × 7 days, then 5 mg BD |
+| Dabigatran | Oral | After ≥ 5 days parenteral anticoagulation |
+| LMWH | SC | First-line in cancer, pregnancy |
+| Warfarin | Oral | With LMWH bridge; INR 2.0–3.0 |
+
+## References
+
+1. Wells PS et al. Evaluation of D-dimer in the diagnosis of suspected DVT. *NEJM.* 2003.
+2. Konstantinides SV et al. 2019 ESC Guidelines on acute pulmonary embolism. *Eur Heart J.* 2020.
+3. Righini M et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism (ADJUST-PE). *JAMA.* 2014.
